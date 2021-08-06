@@ -1,3 +1,5 @@
+**N.B. This only works if you have enabled the Windows 10 compatibility patch when installing the mod!**
+
 1. Go to `Freelancer/EXE` (you should find this where you installed the game)
 2. Open `dgVoodooCpl.exe`
 3. Open the `DirectX` tab
