@@ -1,7 +1,7 @@
 **N.B. This will only work if you have enabled the Windows 10 compat option when installing this mod!**
 
 1. Go to `Freelancer/EXE` (you should find this where you installed the game)
-2. Right-click `dgvoodoo.conf`, and select `Properties`
+2. Right-click `dgvoodoo.conf`, and open `Properties`
 3. Make sure the attribute `Read-only` is unchecked
 4. Open `dgvoodoocpl.exe`
 5. Open the `DirectX` tab
