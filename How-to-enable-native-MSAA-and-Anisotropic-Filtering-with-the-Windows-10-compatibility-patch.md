@@ -3,7 +3,7 @@
 1. Go to `Freelancer/EXE` (you should find this where you installed the game)
 2. Right-click `dgvoodoo.conf`, and select `Properties`
 3. Make sure the attribute `Read-only` is unchecked
-4. Open `dgVoodooCpl.exe`
+4. Open `dgvoodoocpl.exe`
 5. Open the `DirectX` tab
 6. Change the `Texture Filtering` option accordingly
 7. Change the `Antialiasing (MSAA)` option accordingly
