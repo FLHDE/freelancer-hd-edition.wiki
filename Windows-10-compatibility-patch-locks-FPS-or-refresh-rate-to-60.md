@@ -4,6 +4,7 @@
 2. Right-click `dgvoodoo.conf`, and open `Properties`
 3. Make sure the attribute `Read-only` is unchecked
 2. Open `dgvoodoocpl.exe`
-3. Open the `DirectX` tab
-4. Under `Resolution`, select your native resolution and refresh rate
-5. Press `Apply` and `OK`
+3. Make sure `Enumerate refresh rates` is checked
+4. Open the `DirectX` tab
+5. Under `Resolution`, select your native resolution and refresh rate
+6. Press `Apply` and `OK`
