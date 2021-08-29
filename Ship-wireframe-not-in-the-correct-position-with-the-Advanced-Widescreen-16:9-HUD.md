@@ -2,7 +2,7 @@
 
 ![Wireframe](https://i.imgur.com/CWoaZhA.png)
 
-This issue is often caused by playing Freelancer in any aspect ratio other than 16:9.
+This issue is often caused by playing Freelancer: HD Edition with the default settings in any aspect ratio other than 16:9.
 If you want to completely remove the wireframe, you can simply disable the "Advanced Widescreen HUD for 16:9 resolutions" in the mod options when installing the mod.
 However, it's pretty simple to get the wireframe to be in the correct position if your misalignment is similar to the one from the screenshot.
 
