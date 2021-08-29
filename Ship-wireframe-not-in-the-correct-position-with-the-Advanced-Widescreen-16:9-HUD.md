@@ -20,7 +20,7 @@ However, it's pretty simple to get the wireframe to be in the correct position i
 
 If the weapon group buttons are in the way, the only option we have for you is to disable them.
 
-1. In your `Freelancer` folder, go to `EXE`.
+1. In your `Freelancer` folder, open the `EXE` folder.
 2. Right-click `dacom.ini`, click `Properties` and make sure the attribute `Read-only` is unchecked.
 3. Open `dacom.ini` with your favorite text editor and find `line 34`. It should look like this: `HudWeaponGroups.dll`
 4. Now simply put a semicolon in front of this line. It should now look like this: `;HudWeaponGroups.dll`
