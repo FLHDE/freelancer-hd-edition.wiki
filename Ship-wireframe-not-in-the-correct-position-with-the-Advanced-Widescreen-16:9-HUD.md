@@ -1,0 +1,17 @@
+# Ship wireframe not in the correct position with the Advanced Widescreen 16:9 HUD
+
+![Wireframe](https://i.imgur.com/CWoaZhA.png)
+
+This issue is often caused by playing Freelancer in any aspect ratio other than 16:9.
+If you want to completely remove the wireframe, you can simply disable the "Advanced Widescreen HUD for 16:9 resolutions" in the mod options when installing the mod.
+However, it's pretty simple to get the wireframe to be in the correct position if your misalignment is similar to the one from the screenshot.
+
+## How to fix
+1. In your `Freelancer` folder, go to `DATA/INTERFACE`.
+2. Right-click `HudShift.ini`, click `Properties` and make sure the attribute `Read-only` is unchecked.
+3. Open `HudShift.ini` with your favorite text editor and go to `line 278`. It should look like this: `position = 4da2fa,  0.5165, 4da30e, -0.3030, -1.0`
+4. You can now change the first float value of this line, which is `0.5165`.
+   - To move the wireframe to the `left`, decrease this value. Change it to `0.4865` for example.
+   - To move the wireframe to the `right`, increase this value. Change it to `0.5465` for example.
+5. Now look where the wireframe is positioned in-game and keep increasing/decreasing this value until you've got it in the desired position.
+
