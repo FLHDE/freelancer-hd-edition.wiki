@@ -6,4 +6,5 @@
 ## Troubleshooting
 * [Windows 10 compatibility patch locks FPS or refresh rate to 60](https://github.com/BC46/freelancer-hd-edition/wiki/Windows-10-compatibility-patch-locks-FPS-or-refresh-rate-to-60)
 * [Ship wireframe not in the correct position with the Advanced Widescreen 16:9 HUD](https://github.com/BC46/freelancer-hd-edition/wiki/Ship-wireframe-not-in-the-correct-position-with-the-Advanced-Widescreen-16:9-HUD)
+* [No level up after Current Worth exceeds Next Level Requirement](https://github.com/BC46/freelancer-hd-edition/wiki/No-level-up-after-Current-Worth-exceeds-Next-Level-Requirement)
 
