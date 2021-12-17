@@ -11,6 +11,6 @@ If you have a high refresh monitor (120Hz, 144Hz, etc), Freelancer should run ju
 6. Make sure the option `Start with Windows` is enabled under `General properties` on the top left. 
 
 Freelancer: HD Edition should now always run at a high framerate and never dip to 60 FPS.
-**N.B. If you exit the program, the framerate lock will no longer work! Make sure you minimize the application rather than closing it.
+**N.B. If you exit the program, the new framerate lock will no longer work! Make sure you minimize the application rather than closing it.**
 
 ![RivaTuner Statistics Server](https://i.imgur.com/pNaQ9mF.png)
