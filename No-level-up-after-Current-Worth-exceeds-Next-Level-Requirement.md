@@ -1,4 +1,10 @@
+# No level up after Current Worth exceeds Next Level Requirement
+
 Players who started a vanilla playthrough on FL 1.0 and continue with the HDE Edition are likely to run into an issue where they can't progress to the next level. This is caused by an internal mission number change in the official 1.1 patch.
 
 Follow the instructions from this post to resolve the issue:
-https://the-starport.net/freelancer/forum/viewtopic.php?post_id=20878#forumpost20878 
+https://the-starport.net/freelancer/forum/viewtopic.php?post_id=20878#forumpost20878
+
+If you're having trouble following the instructions, please contact us on our Discord server and we'll help you out.
+
+[![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
