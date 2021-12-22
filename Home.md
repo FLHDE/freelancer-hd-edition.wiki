@@ -6,9 +6,10 @@
 ](https://github.com/BC46/freelancer-hd-edition/wiki/How-to-install-Freelancer:-HD-Edition-in-offline-mode)
 
 ## Troubleshooting
-* [Windows 10 compatibility patch locks FPS or refresh rate to 60](https://github.com/BC46/freelancer-hd-edition/wiki/Windows-10-compatibility-patch-locks-FPS-or-refresh-rate-to-60)
-* [Ship wireframe not in the correct position with the Advanced Widescreen 16:9 HUD](https://github.com/BC46/freelancer-hd-edition/wiki/Ship-wireframe-not-in-the-correct-position-with-the-Advanced-Widescreen-16:9-HUD)
+* [Runtime error during mod installation](https://github.com/BC46/freelancer-hd-edition/wiki/Runtime-error-during-mod-installation)
+* [Freelancer does not launch or shows a black screen and then exits](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-does-not-launch-or-shows-a-black-screen-and-then-exits)
 * [Random 60 FPS locks during gameplay](https://github.com/BC46/freelancer-hd-edition/wiki/Random-60-FPS-locks-during-gameplay)
 * [No level up after Current Worth exceeds Next Level Requirement](https://github.com/BC46/freelancer-hd-edition/wiki/No-level-up-after-Current-Worth-exceeds-Next-Level-Requirement)
-* [Freelancer does not launch or shows a black screen and then exits](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-does-not-launch-or-shows-a-black-screen-and-then-exits)
+* [Windows 10 compatibility patch locks FPS or refresh rate to 60](https://github.com/BC46/freelancer-hd-edition/wiki/Windows-10-compatibility-patch-locks-FPS-or-refresh-rate-to-60)
+* [Ship wireframe not in the correct position with the Advanced Widescreen 16:9 HUD](https://github.com/BC46/freelancer-hd-edition/wiki/Ship-wireframe-not-in-the-correct-position-with-the-Advanced-Widescreen-16:9-HUD)
 
