@@ -6,4 +6,4 @@ If you encounter any runtime error during the mod installation, the only known c
 
 **Please, make sure your Freelancer installation is fresh and completely unmodded.** This can't be stressed enough! Even if you had a small mod installed in the past with Freelancer Mod Manager, it's possible the installation can't succeed because of it. 
 
-Simply do a full reinstall of Freelancer and try installing HD Edition again after that.
+Simply perform a full reinstall of Freelancer and try installing HD Edition again after that.
