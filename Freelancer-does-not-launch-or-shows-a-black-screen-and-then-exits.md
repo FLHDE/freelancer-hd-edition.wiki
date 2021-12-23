@@ -12,7 +12,7 @@ If you're on Windows 10 or 11, you need to have DirectPlay enabled in order to p
 Go to Control Panel -> Programs -> Turn Windows features on or off, and ensure "DirectPlay" under "Legacy Components" is checked
 
 ## Possible solution #3
-If this didn't fix your issue, please ensure you installed Freelancer: HD Edition with a clean Freelancer installation.
+Please ensure you installed Freelancer: HD Edition with a clean Freelancer installation. If unsure, reinstall Freelancer.
 
 ## Possible solution #4
 Try reinstalling the mod, but disable the `Windows 10 Compatibility Patch` option. It can cause problems on some PC's.
