@@ -9,7 +9,7 @@ Rename the SinglePlayer folder to anything you want, e.g. "SinglePlayer_bak".
 ## Possible solution #2
 If you're on Windows 10 or 11, you need to have DirectPlay enabled in order to play Freelancer.
 
-Go to Control Panel -> Programs -> Turn Windows features on or off, and ensure "DirectPlay" under "Legacy Components" is checked
+Go to Control Panel -> Programs -> Turn Windows features on or off, and ensure "DirectPlay" under "Legacy Components" is checked.
 
 ## Possible solution #3
 Please ensure you installed Freelancer: HD Edition with a clean Freelancer installation. If unsure, reinstall Freelancer.
