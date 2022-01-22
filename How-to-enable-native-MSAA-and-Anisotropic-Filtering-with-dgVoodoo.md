@@ -1,4 +1,4 @@
-**N.B. This will only work if you have enabled the Windows 10 compat option when installing this mod!**
+**N.B. This will only work if you have enabled the dgVoodoo Graphics API when installing this mod!**
 
 1. Go to `Freelancer/EXE` (you should find this where you installed the game)
 2. Right-click `dgVoodoo.conf`, and open `Properties`
