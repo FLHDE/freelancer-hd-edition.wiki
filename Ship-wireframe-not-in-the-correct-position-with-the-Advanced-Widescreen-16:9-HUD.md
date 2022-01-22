@@ -9,10 +9,10 @@ However, it's pretty simple to get the wireframe to be in the correct position i
 ## How to fix
 1. In your `Freelancer` folder, go to `DATA/INTERFACE`.
 2. Right-click `HudShift.ini`, click `Properties` and make sure the attribute `Read-only` is unchecked.
-3. Open `HudShift.ini` with your favorite text editor and find `line 278`. It should look like this: `position = 4da2fa,  0.5165, 4da30e, -0.3030, -1.0`
-4. You can now change the first float value of this line, which is `0.5165`.
-   - To move the wireframe to the `left`, decrease this value. Change it to `0.4865` for example.
-   - To move the wireframe to the `right`, increase this value. Change it to `0.5465` for example.
+3. Open `HudShift.ini` with your favorite text editor and find `line 278`. It should look like this: `position = 4da2fa,  0.1765, 4da30e, -0.3025`
+4. You can now change the first float value of this line, which is `0.1765`.
+   - To move the wireframe to the `left`, decrease this value. Change it to `0.1665` for example.
+   - To move the wireframe to the `right`, increase this value. Change it to `0.1865` for example.
 5. Save the file, and look where the wireframe is positioned in-game and keep increasing/decreasing this value until you've got it in the desired position.
 
 ### Weapon group fix
