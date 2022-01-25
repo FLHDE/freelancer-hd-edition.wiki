@@ -1,4 +1,4 @@
-**N.B. This will only work if you've enabled the Single Player Console option when installing this mod!**
+**N.B. This will only work if you're in Single Player and if you've enabled the Single Player Console option when installing this mod!**
 
 This tutorial will show you 3 commands that you'll need to own and manage multiple ships. Press the `Enter` key in-game and type in the designated command. Keep in mind that the commands we're showing here need to be entered while docked at a base.
 
