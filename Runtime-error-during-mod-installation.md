@@ -1,5 +1,3 @@
-# Runtime error during mod installation
-
 ![Runtime error](https://cdn.discordapp.com/attachments/875358322230960149/922279046493134868/unknown.png)
 
 If you encounter any runtime error during the mod installation, the only known cause is installing the mod on top of a dirty (modified) Freelancer installation.
