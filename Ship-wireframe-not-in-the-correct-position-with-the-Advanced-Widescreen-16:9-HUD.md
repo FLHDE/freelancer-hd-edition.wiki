@@ -7,7 +7,7 @@ If you want to completely remove the Advanced Widescreen additions altogether, y
 However, it's pretty simple to get the wireframe to be in the correct position if your misalignment is similar to the one from the screenshot.
 
 ## How to fix
-1. In your `Freelancer` folder, go to `DATA/INTERFACE`.
+1. In your `Freelancer: HD Edition` installation folder, go to `DATA/INTERFACE`.
 2. Right-click `HudShift.ini`, click `Properties` and make sure the attribute `Read-only` is unchecked.
 3. Open `HudShift.ini` with your favorite text editor and find `line 279`. It should look like this: `position = 4da2fa,  0.1765, 4da30e, -0.3025`
 4. You can now change the first float value of this line, which is `0.1765`.
@@ -20,7 +20,7 @@ However, it's pretty simple to get the wireframe to be in the correct position i
 
 If the weapon group buttons are in the way, the only option we have for you is to disable them.
 
-1. In your `Freelancer` folder, open the `EXE` folder.
+1. In your `Freelancer: HD Edition` installation folder, open the `EXE` folder.
 2. Right-click `dacom.ini`, click `Properties` and make sure the attribute `Read-only` is unchecked.
 3. Open `dacom.ini` with your favorite text editor and find `line 34`. It should look like this: `HudWeaponGroups.dll`
 4. Now simply put a semicolon in front of this line. It should now look like this: `;HudWeaponGroups.dll`
