@@ -1,5 +1,3 @@
-# Freelancer does not launch or shows a black screen and then exits
-
 ## Possible solution #1
 This issue may be caused by save files that still remain from a Freelancer playthrough with a different mod.
 
