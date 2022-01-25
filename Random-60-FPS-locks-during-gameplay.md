@@ -1,5 +1,3 @@
-# Random 60 FPS locks during gameplay
-
 If you have a high refresh monitor (120Hz, 144Hz, etc), Freelancer should run just fine at your native refresh rate by default. However, you may experience completely random locks to 60 FPS during gameplay, which is an issue that is present in normal Freelancer as well. This guide will show you how to fix it.
 
 1. Download the latest version of Guru3D RTSS RivaTuner Statistics Server: https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html
