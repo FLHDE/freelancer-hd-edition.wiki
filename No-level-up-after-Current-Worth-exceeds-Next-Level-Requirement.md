@@ -1,5 +1,3 @@
-# No level up after Current Worth exceeds Next Level Requirement
-
 Players who started a vanilla playthrough on FL 1.0 and continue with the HD Edition are likely to run into an issue where they can't progress to the next level. This is caused by an internal mission number change in the official 1.1 patch, which is included in HDE.
 
 There are two possible solutions to this problem:
