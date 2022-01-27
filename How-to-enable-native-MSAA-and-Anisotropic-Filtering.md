@@ -27,3 +27,4 @@
     1. Change the number right to the `=` sign to one of the following values:
         1. `0` = Off
         2. `1` = On
+7. Save and exit.
