@@ -16,7 +16,7 @@ This tutorial page will show you how to install Freelancer: HD Edition. The regu
     4. https://bolte.io/freelancer-hd-edition-0.5.zip
     5. https://github.com/BC46/freelancer-hd-edition/archive/refs/tags/0.5.zip
     6. https://archive.org/download/freelancer-hd-edition-0.5/freelancer-hd-edition-0.5.zip
-3. Open the zip and extract all of its contents to your Freelancer installation folder
+3. Open the zip and extract all of the content inside of the `freelancer-hd-edition-0.5` to your Freelancer installation folder
     1. Make sure you allow all files to be overwritten
 
 ## Issues
