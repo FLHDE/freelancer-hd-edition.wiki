@@ -6,6 +6,6 @@ If you encounter any runtime error during the mod installation, the only known c
 
 Simply perform a full reinstall of Freelancer (make sure the original Freelancer directory is fully deleted before reinstalling) and try installing HD Edition again after that.
 
-If having a clean Freelancer installation didn't fix the issue for you, please contact us on our Discord server and we'll help you out.
+If the issue still persists even with a 100% clean Freelancer installation, please contact us on our Discord server and we'll help you out.
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
