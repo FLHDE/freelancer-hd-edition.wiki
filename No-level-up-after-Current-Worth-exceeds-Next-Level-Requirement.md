@@ -4,7 +4,7 @@ There are two possible solutions to this problem:
 1. Fix your own save file manually.
 2. Restart your playthrough with "New Game" on HDE or the 1.1 patch.
 
-For step 1, follow the instructions from this post to resolve the issue:
+For option 1, follow the instructions from this post to resolve the issue:
 https://the-starport.net/freelancer/forum/viewtopic.php?post_id=20878#forumpost20878
 
 If you're having trouble following the instructions, please contact us on our Discord server and we'll help you out.
