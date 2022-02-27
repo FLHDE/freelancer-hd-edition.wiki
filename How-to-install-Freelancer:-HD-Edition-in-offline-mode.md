@@ -10,7 +10,7 @@ While using the installer you may have noticed that the mod needs to be download
     6. https://archive.org/download/freelancer-hd-edition-0.5/freelancer-hd-edition-0.5.zip
 3. Inside the folder in which the installer is located, open CMD.
 4. Enter the following command: `FreelancerHDSetup_v0_5.exe /sourcefile=C:\freelancer-hd-edition-0.5.zip`
-    * `C:\freelancer-hd-edition-0.5.zip` has to be replaced with the path where the downloaded zip from step 2 is located.
+    * `C:\freelancer-hd-edition-0.5.zip` has to be replaced with the path where the downloaded zip from step 2 is located. If the path contains spaces, wrap it in quotes, e.g. `"C:\My folder\freelancer-hd-edition-0.5.zip"`.
 5. The installer will now launch, and it should install the mod without downloading it.
 
 ![CMD](https://i.imgur.com/CLHmRV6.png)
