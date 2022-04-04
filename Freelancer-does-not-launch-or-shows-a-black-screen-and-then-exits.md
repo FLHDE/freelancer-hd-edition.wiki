@@ -12,7 +12,7 @@ If this solution didn't work for you, you may revert the change you made in `dac
 
 This issue may be caused by save files that still remain from a Freelancer playthrough with a different mod.
 
-In your file explorer, go to Documents/My Games/Freelancer/Accts
+In your file explorer, go to Documents/My Games/Freelancer/Accts.
 Rename the SinglePlayer folder to anything you want, e.g. "SinglePlayer_bak".
 
 It's also good to know that there's an option in the installer that will ensure save files are saved in a different folder. Enabling this may help resolve conflicts when having multiple mods installed simultaneously. 
