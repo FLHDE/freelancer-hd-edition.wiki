@@ -16,3 +16,9 @@
 ](https://github.com/BC46/freelancer-hd-edition/wiki/How-to-install-Freelancer:-HD-Edition-in-offline-mode)
 * [Owning multiple ships in Single Player](https://github.com/BC46/freelancer-hd-edition/wiki/Owning-multiple-ships-in-Single-Player)
 
+
+***
+
+Can't find what you're looking for? Join our Discord server and we'll help you out.
+
+[![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
