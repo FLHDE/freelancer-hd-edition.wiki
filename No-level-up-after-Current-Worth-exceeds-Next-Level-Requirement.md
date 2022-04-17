@@ -6,7 +6,7 @@ There are two possible solutions to this problem:
 
 For option 1, follow the instructions from this post to resolve the issue:
 https://the-starport.net/freelancer/forum/viewtopic.php?post_id=20878#forumpost20878.
-NOTE: This approach requires you to decode your savefile with FlCodec, which you can download [here](http://adoxa.altervista.org/freelancer/tools.html#flcodec).
+NOTE: This approach requires you to decode your save file with FlCodec, which you can download [here](http://adoxa.altervista.org/freelancer/tools.html#flcodec).
 
 If you're having trouble following the instructions, please contact us on our Discord server and we'll help you out.
 
