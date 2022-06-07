@@ -12,10 +12,12 @@
 ## Tutorials
 * [Freelancer: HD Edition installation instructions](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer:-HD-Edition-installation-instructions)
 * [How to enable native MSAA and Anisotropic Filtering](https://github.com/BC46/freelancer-hd-edition/wiki/How-to-enable-native-MSAA-and-Anisotropic-Filtering)
-* [How to install Freelancer: HD Edition in offline mode
-](https://github.com/BC46/freelancer-hd-edition/wiki/How-to-install-Freelancer:-HD-Edition-in-offline-mode)
+
 * [Owning multiple ships in Single Player](https://github.com/BC46/freelancer-hd-edition/wiki/Owning-multiple-ships-in-Single-Player)
 
+## Legacy
+* [How to install Freelancer: HD Edition in offline mode
+](https://github.com/BC46/freelancer-hd-edition/wiki/How-to-install-Freelancer:-HD-Edition-in-offline-mode)
 
 ***
 
