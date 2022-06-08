@@ -1,3 +1,5 @@
+### NOTE: This tutorial is outdated since the mod now ships with an offline installer out of the box!
+
 While using the installer you may have noticed that the mod needs to be downloaded from an external source. However, it doesn't have to be this way. This tutorial will show you how you can use the installer's offline functionality.
 
 1. Download the installer if you haven't already: https://www.moddb.com/mods/freelancer-hd-edition/downloads/freelancer-hd-edition-05 (Mirror: https://github.com/BC46/freelancer-hd-edition/releases/download/0.5/FreelancerHDSetup_v0_5-2.exe)
