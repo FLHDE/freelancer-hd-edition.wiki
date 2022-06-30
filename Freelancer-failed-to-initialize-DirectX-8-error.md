@@ -1,0 +1,9 @@
+![DirectX 8 error](https://i.imgur.com/Dr99Wec.png)
+
+This error is often caused by the fact that the main GPU doesn't support the selected Anti Aliasing or Anisotropic Filtering settings. Usually this happens because an older generation of integrated graphics from Intel or AMD has been selected instead of the dedicated GPU.
+
+If you have a dedicated NVIDIA or AMD GPU that definitely supports Anti Aliasing and Anisotropic Filtering, please make sure this GPU is actually utilized when loading Freelancer. Visit this link to see how to do this: https://www.ubisoft.com/en-us/help/connectivity-and-performance/article/switching-to-the-computers-dedicated-gpu/000062995.
+
+If you do not have a dedicated GPU that supports Anti Aliasing or Anisotropic Filtering, please reinstall the mod and ensure those options are disabled.
+
+![image](https://user-images.githubusercontent.com/45081813/176670745-1b6c1e42-27c7-4284-ad6f-4948b4fc0702.png)
