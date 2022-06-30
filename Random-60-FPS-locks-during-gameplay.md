@@ -11,6 +11,6 @@ If you have a high refresh monitor (120Hz, 144Hz, etc), Freelancer should run ju
 Freelancer: HD Edition should now always run at a high framerate and never dip to 60 FPS.
 **N.B. If you exit the program, the new framerate lock will no longer work! Make sure you minimize the application rather than closing it.**
 
-Also, DO NOT set the Application detection level to Medium or High. This can cause issues in Freelancer specifically.
+Also, DO NOT set the Application detection level to Medium or High. This can cause issues in Freelancer specifically. Therefore, you should keep it at Low.
 
 ![RivaTuner Statistics Server](https://i.imgur.com/pNaQ9mF.png)
