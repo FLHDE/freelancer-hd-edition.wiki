@@ -5,10 +5,11 @@
 2. Right-click `dgVoodoo.conf`, and open `Properties`
 3. Make sure the attribute `Read-only` is unchecked
 4. Open `dgVoodooCpl.exe` as an administrator
-5. Open the `DirectX` tab
-6. Change the `Texture Filtering` option accordingly
-7. Change the `Antialiasing (MSAA)` option accordingly
-8. Press `Apply` and `OK`
+5. Make sure `Config folder / Running instance` is set to the installation directory of Freelancer: HD Edition 
+6. Open the `DirectX` tab
+7. Change the `Texture Filtering` option accordingly
+8. Change the `Antialiasing (MSAA)` option accordingly
+9. Press `Apply` and `OK`
 
 ## DxWrapper
 1. Open the `EXE` folder where Freelancer: HD Edition has been installed
