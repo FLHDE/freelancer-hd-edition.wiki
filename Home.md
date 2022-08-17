@@ -8,6 +8,7 @@
 * [Freelancer failed to initialize DirectX 8 error](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-failed-to-initialize-DirectX-8-error)
 * ["I'm sorry, but the account name and password you provided are not valid on this server." error on launch](https://github.com/BC46/freelancer-hd-edition/wiki/%22I'm-sorry,-but-the-account-name-and-password-you-provided-are-not-valid-on-this-server.%22-error-on-launch)
 * [Lighting bug inside bases](https://github.com/BC46/freelancer-hd-edition/wiki/Lighting-bug-inside-bases)
+* [Slight input latency](https://github.com/BC46/freelancer-hd-edition/wiki/Slight-input-latency)
 * [Runtime error during mod installation](https://github.com/BC46/freelancer-hd-edition/wiki/Runtime-error-during-mod-installation)
 
 ## Tutorials
