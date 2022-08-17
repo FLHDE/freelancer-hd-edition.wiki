@@ -9,3 +9,5 @@
 7. Open the `DirectX` tab
 8. Under `Resolution`, select your native resolution and refresh rate
 9. Press `Apply` and `OK`
+
+While installing this mod, the dgVoodoo page will always ask you for your monitor's refresh rate. By default it tries to get the refresh rate of your main monitor. If this pre-determined value is for some reason incorrect, please make sure to enter the correct value. This way you don't have to perform all the manual steps above.
