@@ -23,7 +23,7 @@ If you're on Windows 10 or 11, you need to have DirectPlay enabled in order to p
 Go to Control Panel -> Programs -> Turn Windows features on or off, and ensure "DirectPlay" under "Legacy Components" is checked.
 
 ## Possible solution #4
-Please ensure you installed Freelancer: HD Edition with a clean Freelancer installation. If unsure, reinstall Freelancer.
+Please ensure you installed Freelancer: HD Edition with a clean Freelancer installation. If unsure, uninstall Freelancer and make sure all the installation files have been deleted. Next reinstall Freelancer.
 
 ## Possible solution #5
 Try reinstalling the mod, but on the `Graphics API` page, make sure `dgVoodoo` is not checked. It can cause issues on some PC's.
