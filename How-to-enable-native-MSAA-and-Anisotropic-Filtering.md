@@ -1,4 +1,4 @@
-### NOTE: The Freelancer: HD Edition installer already offers MSAA and Anisotropic Filtering options out of the box. They can be selected when either the "dgVoodoo" or "DxWrapper" Graphics API option has been selected during the installation.
+### NOTE: The Freelancer: HD Edition installer already offers MSAA and Anisotropic Filtering options out of the box. They can be enabled when either the "dgVoodoo" or "DxWrapper" Graphics API option has been selected during the installation.
 
 ![image](https://user-images.githubusercontent.com/45081813/185217226-30b950fb-8a44-4ed0-ae79-fb0a86a06107.png)
 
