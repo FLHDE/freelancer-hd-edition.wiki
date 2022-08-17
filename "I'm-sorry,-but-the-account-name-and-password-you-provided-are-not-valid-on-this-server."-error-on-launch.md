@@ -11,4 +11,4 @@ If the game runs without issues after performing these steps, we would really ap
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
 
-This is an issue that only a very few amount of players have reported since the release of HDE version 0.5, making this bug very rare. Because of this, we have unfortunately not been able to find the root cause of the issue, hence we can't properly fix it. It would be amazing if you could help us figure it out!
+This is an issue that only a very few amount of players have reported since the release of HDE version 0.5, making this bug very rare. Because of this, we have unfortunately not been able to find the root cause of the issue yet, hence we can't properly fix it. It would be amazing if you could help us figure it out!
