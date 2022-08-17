@@ -1,4 +1,4 @@
-# Ship wireframe not in the correct position with the Advanced Widescreen 16:9 HUD
+### NOTE: This issue has already been fixed since an installer update for version 0.4.1 was released.
 
 ![Wireframe](https://i.imgur.com/CWoaZhA.png)
 
