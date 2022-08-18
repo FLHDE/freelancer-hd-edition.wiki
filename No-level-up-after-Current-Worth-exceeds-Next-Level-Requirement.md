@@ -1,8 +1,8 @@
-Players who started a vanilla playthrough on FL 1.0 and continue with the HD Edition are likely to run into an issue where they can't progress to the next level. This is caused by an internal mission number change in the official 1.1 patch, which is included in HDE.
+Players who started a vanilla playthrough on Freelancer 1.0 and continue with the HD Edition are likely to run into an issue where they can't progress to the next level. This is caused by an internal mission number change in the official Freelancer 1.1 patch, which is included in HD Edition.
 
 There are two possible solutions to this problem:
 1. Fix your own save file manually.
-2. Restart your playthrough with "New Game" on HDE or the 1.1 patch.
+2. Restart your playthrough with "New Game" on HD Edition or the 1.1 patch.
 
 For option 1, follow the instructions from this post to resolve the issue:
 https://the-starport.net/freelancer/forum/viewtopic.php?post_id=20878#forumpost20878.
