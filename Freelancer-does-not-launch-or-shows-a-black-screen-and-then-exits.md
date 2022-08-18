@@ -33,3 +33,46 @@ If none of these worked, please contact us on our Discord server; we'll help you
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
 
+## Possible solution #7
+A crash might occur because one or more features that Freelancer: HD Edition may not work on your computer.
+
+1. Reproduce the crash.
+2. In your Windows start menu, search for a program called "Event Viewer". It may have a different name if Windows is set to another language.
+3. Go to Windows Logs -> Application.
+
+![image](https://user-images.githubusercontent.com/45081813/185439365-b8869c3c-dd6f-475a-8ff8-8d7a8284b3b6.png)
+
+You should now see one or more errors from when you made the game crash. Click on the oldest one from that timestamp. In this screenshot here, it's the third error.
+
+![image](https://user-images.githubusercontent.com/45081813/185439698-2439e3af-d167-4188-83f7-3981d61f1581.png)
+
+Look at the filename of the `Faulting module path`. In this screenshot, it's `d3d8.dll`. Check if the filename from your error is in this list:
+
+* d3d8.dll
+* d3d9.dll
+* console.dll
+* DelayDisplay.dll
+* dxgi.dll
+* dxwrapper.dll
+* flplusplus.dll
+* HudFacility.dll
+* HUDless.dll
+* HudShift.dll
+* HudStatus.dll
+* HudTarget.dll
+* HudWeaponGroups.dll
+* jflp.dll
+* MP3codec.dll
+* MPRep.dll
+* MultiIntro.dll
+* numeric.dll
+* ranks.dll
+* storyfactions.dll
+* Territory.dll
+* TurretZoom.dll
+* WheelScroll.dll
+* Zone.dll
+
+If the filename from the `Faulting module path` is in this list, go to the EXE folder of your Freelancer: HD Edition installation directory, and try renaming this file. For example, rename `Zone.dll` to `Zone_.dll`. Doing so may fix the crash. If it doesn't, please contact us on Discord.
+
+[![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
