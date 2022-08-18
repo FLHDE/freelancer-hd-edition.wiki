@@ -10,7 +10,7 @@ The Bloom ReShade effect is also a very demanding option. Significant spikes in 
 Depending on how high the current resolution is, a lower-end system may not be able to handle it too well. If you're playing on a high resolution like `2560x1440` or `3840x2160` with a lot of lag, try lowering the resolution first. This can be done in-game in the display settings. Alternatively, you can enter custom resolutions in `Documents/My Games/Freelancer/PerfOptions.ini` under [Display]. Keep in mind that whatever resolution you enter here, it needs to be actually selectable in the Windows display settings, otherwise Freelancer can't run with it.
 
 ### #4. Anisotropic Filtering
-In general, Anisotropic Filtering is not a very demanding option. However `16x` can be quite on some lower-end systems. Try lowering it to `4x`, `2x` or completely disabling it to see if that helps.
+In general, Anisotropic Filtering is not a very demanding option. However `16x` can be quite heavy on some lower-end systems. Try lowering it to `4x`, `2x` or completely disabling it to see if that helps.
 
 ### #5. Fake HDR (ReShade effect)
 Fake HDR is certainly not as demanding as Anti-Aliasing and Bloom, but it still increases GPU usage. Disabling this option will decrease the GPU usage a bit.
