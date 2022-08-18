@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/45081813/185227818-7d2d3326-84d2-4b24-853f-f435342c7f96.png)
 
-If you see this message when launching Freelancer, perform the following steps:
+If you see this message when launching Freelancer: HD Edition, perform the following steps:
 
 1. Inside the `EXE` folder of your HD Edition installation directory, open the `dacom.ini` file. 
 2. Inside this file, below `[Libraries]` on line 35, you should have `flplusplus.dll`.
@@ -11,4 +11,4 @@ If the game runs without issues after performing these steps, we would really ap
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
 
-This is an issue that only a very few amount of players have reported since the release of HDE version 0.5, making this bug very rare. Because of this, we have unfortunately not been able to find the root cause of the issue yet, hence we can't properly fix it. It would be amazing if you could help us figure it out!
+This is an issue that only a very few amount of players have reported since the release of Freelancer: HD Edition version 0.5, making this bug very rare. Because of this, we have unfortunately not been able to find the root cause of the issue yet, hence we can't properly fix it. It would be amazing if you could help us figure it out!
