@@ -16,7 +16,7 @@ In general, Anisotropic Filtering is not a very demanding option. However `16x` 
 Fake HDR is certainly not as demanding as Anti-Aliasing and Bloom, but it still increases the GPU usage. Disabling this option will decrease the GPU usage a bit.
 
 ### 6. Draw distances
-From our tests, playing HDE with maximized draw distances ran fine even on a laptop with an Intel integrated GPU. However, playing with maximized draw distances still increases the GPU and Memory usage. Not that much though since Freelancer mostly uses low-polygon models. Though you might see an increase in performance by lowering the Draw distances to a value like `x4` or `x2`, etc.
+From our tests, playing Freelancer: HD Edition with maximized draw distances ran fine even on a laptop with an Intel integrated GPU. However, playing with maximized draw distances still increases the GPU and Memory usage. Not that much though since Freelancer mostly uses low-polygon models. Though you might see an increase in performance by lowering the Draw distances to a value like `x4` or `x2`, etc.
 
 ### #7. Increased saturation (ReShade effect)
 Increased saturation is not very GPU-intensive. Disabling it will decrease GPU usage slightly though.
