@@ -19,15 +19,13 @@ Fake HDR is certainly not as demanding as Anti-Aliasing and Bloom, but it still 
 From our tests, playing HDE with maximized draw distances ran fine even on a laptop with an Intel integrated GPU. However, playing with maximized draw distances still increases the GPU and Memory usage. Not that much since Freelancer mostly uses low-polygon models. Though you might see an increase in performance by lowering the Draw distances to a value like `x4` or `x2`, etc.
 
 ### #7. Increased saturation (ReShade effect)
-Increased saturation is not very GPU-intensive. Disabling it will decrease GPU usage though.
+Increased saturation is not very GPU-intensive. Disabling it will decrease GPU usage slightly though.
 
 ### #8. Adaptive sharpening (ReShade effect)
 Despite what many people may believe, the adaptive sharpening effect actually uses very little GPU power. You could try disabling it to see if it increases in-game performance.
 
 ### #9. Tonemap/Increased gamma (ReShade effect)
-The Tonemap shader is only used when HDE is played in Windowed or Fullscreen Windowed mode to mitigate the broken in-game Gamma slider. It's a very efficient effect in the sense that it's not demanding at all. Disabling it will result in less GPU usage.
-
-
+The Tonemap shader is only used when HDE is played in Windowed or Fullscreen Windowed mode to mitigate the broken in-game Gamma slider. It's a very efficient effect in the sense that it's not demanding at all. Disabling it will result in a bit less GPU usage.
 
 
 ## Inconsistent stutters and/or FPS locks on good hardware
