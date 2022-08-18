@@ -1,4 +1,4 @@
-If you have a high refresh monitor (120Hz, 144Hz, etc), Freelancer should run just fine at your native refresh rate by default. However, you may experience completely random locks to 60 FPS during gameplay, which is an issue that is present in normal Freelancer as well. This guide will show you how to fix it.
+If you have monitor that supports high refresh rates (120Hz, 144Hz, etc), Freelancer should run just fine at your native refresh rate by default. However, you may experience completely random locks to 60 FPS during gameplay, which is an issue that is present in vanilla Freelancer as well. This guide will show you how to fix it.
 
 1. Download the latest version of Guru3D RTSS RivaTuner Statistics Server: https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html
 2. Install the program.
@@ -11,6 +11,6 @@ If you have a high refresh monitor (120Hz, 144Hz, etc), Freelancer should run ju
 Freelancer: HD Edition should now always run at a high framerate and never dip to 60 FPS.
 **N.B. If you exit the program, the new framerate lock will no longer work! Make sure you minimize the application rather than closing it.**
 
-Also, DO NOT set the Application detection level to Medium or High. This can cause issues in Freelancer specifically. Therefore, you should keep it at Low.
+Also, DO NOT set the `Application detection level` to `Medium` or `High`. This can cause issues in Freelancer specifically. Therefore, you should keep it at `Low`.
 
 ![RivaTuner Statistics Server](https://i.imgur.com/pNaQ9mF.png)
