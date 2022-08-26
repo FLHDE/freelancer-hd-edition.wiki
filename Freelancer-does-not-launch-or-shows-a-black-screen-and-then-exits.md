@@ -75,6 +75,8 @@ Look at the filename of the `Faulting module path`. In this screenshot, it's `d3
 * WheelScroll.dll
 * Zone.dll
 
-If the filename from the `Faulting module path` is in this list, go to the EXE folder of your Freelancer: HD Edition installation directory, and try renaming this file. For example, rename `Zone.dll` to `Zone_.dll`. Doing so may fix the crash. If it doesn't, please contact us on Discord.
+If the filename from the `Faulting module path` is in the list above, go to the EXE folder of your Freelancer: HD Edition installation directory, and try renaming this file. For example, rename `Zone.dll` to `Zone_.dll`. Doing so may fix the crash. If it doesn't, please contact us on Discord.
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
+
+The most common `Faulting module path` is `d3d8.dll`, which is often caused by the default dgVoodoo Graphics API selected in the installer options. Please select a different graphics API when reinstalling this mod if you experience this.
