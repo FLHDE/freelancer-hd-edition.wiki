@@ -6,7 +6,7 @@ There are two possible solutions to this problem:
 
 For option 1, follow the instructions from this post to resolve the issue:
 https://the-starport.net/freelancer/forum/viewtopic.php?post_id=20878#forumpost20878.
-NOTE: This approach requires you to decode your save file with FlCodec, which you can download [here](http://adoxa.altervista.org/freelancer/tools.html#flcodec).
+NOTE: Since Freelancer: HD Edition v0.6, your save games are not encoded by default. Therefore, you can edit your own save files right away without having to decode them. If for some reason your save files are still encoded, you need to decode them manually with FlCodec, which you can download [here](http://adoxa.altervista.org/freelancer/tools.html#flcodec).
 
 If you're having trouble following the instructions, please contact us on our Discord server and we'll help you out.
 
