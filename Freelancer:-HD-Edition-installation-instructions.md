@@ -10,13 +10,10 @@ This tutorial page will show you how to install Freelancer: HD Edition. The regu
 
 1. Ensure you have a clean Freelancer installation on your PC
 2. Download the mod zip from any of the following resources:
-    1. https://onedrive.live.com/download?cid=F03BDD831B77D1AD&resid=F03BDD831B77D1AD%2193138&authkey=AN1qT9jEN5eUIUo
-    2. https://pechey.net/files/freelancer-hd-edition-0.5.zip
-    3. http://luyten.viewdns.net:8080/freelancer-hd-edition-0.5.0.zip
-    4. https://bolte.io/freelancer-hd-edition-0.5.zip
-    5. https://github.com/BC46/freelancer-hd-edition/archive/refs/tags/0.5.zip
-    6. https://archive.org/download/freelancer-hd-edition-0.5/freelancer-hd-edition-0.5.zip
-3. Open the zip and extract all of the content inside of the `freelancer-hd-edition-0.5` folder to your Freelancer installation directory
+    1. https://archive.org/download/freelancer-hd-edition-0.6/freelancer-hd-edition-0.6.7z
+    5. https://github.com/BC46/freelancer-hd-edition/archive/refs/tags/0.6.zip
+        1. NOTE: Downloading from the `GitHub` mirror will sometimes result in an incomplete download! Use the `archive.org` mirror for guaranteed correct downloads.
+3. Open the zip and extract all of the content inside the `freelancer-hd-edition-0.6` folder to your Freelancer installation directory
     1. Make sure you allow all files to be overwritten
 
 ## Issues
