@@ -1,18 +1,16 @@
-### NOTE: This tutorial is outdated since the mod now ships with an offline installer out of the box!
+### NOTE: This tutorial is outdated since the mod now ships with an offline installer out of the box! Download it [here](https://www.moddb.com/mods/freelancer-hd-edition/downloads). This tutorial will be using the online installer.
 
-While using the installer you may have noticed that the mod needs to be downloaded from an external source. However, it doesn't have to be this way. This tutorial will show you how you can use the installer's offline functionality.
+While using the online installer you may have noticed that the mod needs to be downloaded from an external source. However, it doesn't have to be this way. This tutorial will show you how you can use the online installer's offline functionality.
 
-1. Download the installer if you haven't already: https://www.moddb.com/mods/freelancer-hd-edition/downloads/freelancer-hd-edition-05 (Mirror: https://github.com/BC46/freelancer-hd-edition/releases/download/0.5/FreelancerHDSetup_v0_5-2.exe)
+1. Download the online installer: https://github.com/oliverpechey/Freelancer-hd-edition-install-script/releases/download/0.6/FreelancerHDSetup_v_0_6_online.exe
 2. Download the mod zip from one of the following sources: 
-    1. https://onedrive.live.com/download?cid=F03BDD831B77D1AD&resid=F03BDD831B77D1AD%2193138&authkey=AN1qT9jEN5eUIUo
-    2. https://pechey.net/files/freelancer-hd-edition-0.5.zip
-    3. http://luyten.viewdns.net:8080/freelancer-hd-edition-0.5.0.zip
-    4. https://bolte.io/freelancer-hd-edition-0.5.zip
-    5. https://github.com/BC46/freelancer-hd-edition/archive/refs/tags/0.5.zip
-    6. https://archive.org/download/freelancer-hd-edition-0.5/freelancer-hd-edition-0.5.zip
+    1. https://archive.org/download/freelancer-hd-edition-0.6/freelancer-hd-edition-0.6.7z
+    2. https://github.com/BC46/freelancer-hd-edition/archive/refs/tags/0.6.zip
+        1. NOTE: Downloading from the `GitHub` mirror will sometimes result in an incomplete download! Use the `archive.org` mirror for guaranteed correct downloads.
 3. Inside the folder in which the installer is located, open CMD.
-4. Enter the following command: `FreelancerHDSetup_v0_5.exe /sourcefile=C:\freelancer-hd-edition-0.5.zip`
-    * `C:\freelancer-hd-edition-0.5.zip` has to be replaced with the path where the downloaded zip from step 2 is located. If the path contains spaces, wrap it in quotes, e.g. `"C:\My folder\freelancer-hd-edition-0.5.zip"`.
+4. Enter the following command: `FreelancerHDSetup_v0_6_online.exe /sourcefile=C:\freelancer-hd-edition-0.6.7z`.
+    * `C:\freelancer-hd-edition-0.6.z` has to be replaced with the path where the downloaded zip from step 2 is located. This file name could also end with `.zip` instead of `.7z`. If the path contains spaces, wrap it in quotes, e.g. `"C:\My folder\freelancer-hd-edition-0.6.7z"`.
 5. The installer will now launch, and it should install the mod without downloading it.
+    1. If the specified `sourcefile` cannot be found, you'll get an error.
 
 ![CMD](https://i.imgur.com/CLHmRV6.png)
