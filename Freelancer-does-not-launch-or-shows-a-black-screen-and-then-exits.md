@@ -16,7 +16,7 @@ Go to Control Panel -> Programs -> Turn Windows features on or off, and ensure `
 Try reinstalling the mod, but on the `Graphics API` page, make sure `dgVoodoo` is not checked. It can cause issues on some PCs.
 
 ## Possible solution #4
-Please ensure you installed Freelancer: HD Edition with a clean Freelancer installation. If unsure, uninstall Freelancer and make sure all the installation files have been deleted. Next reinstall Freelancer.
+Please ensure you installed Freelancer: HD Edition with a clean Freelancer installation. If unsure, uninstall Freelancer and make sure all the installation files have been deleted. Next reinstall Freelancer and the HD Edition.
 
 ## Possible solution #5
 If none of these solutions worked, please contact us on our Discord server; we'll help you out.
