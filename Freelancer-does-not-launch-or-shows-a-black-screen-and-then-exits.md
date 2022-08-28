@@ -34,7 +34,7 @@ A crash might occur because one or more features that Freelancer: HD Edition off
 
 ![image](https://user-images.githubusercontent.com/45081813/185439365-b8869c3c-dd6f-475a-8ff8-8d7a8284b3b6.png)
 
-You should now see one or more errors from when you made the game crash. Click on the oldest one from that timestamp. In this screenshot, it's the third error.
+You should now see one or more errors from when you made the game crash. Have a look at all of them. In this screenshot, we inspect the third error.
 
 ![image](https://user-images.githubusercontent.com/45081813/185450850-34a7bb0d-0245-4d41-b3a9-39d1707e569b.png)
 
