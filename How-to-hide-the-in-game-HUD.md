@@ -1,7 +1,7 @@
 In vanilla Freelancer, the HUD you have in space can only be minimized, not completely hidden. Luckily Freelancer: HD Edition comes with a plugin that allows you to actually hide it! This tutorial will show you how to use it.
 
 1. In Freelancer, go to `OPTIONS` -> `CONTROLS`.
-2. Next, open the `INTERFACE` tab and find the `MINIMIZE HUD` control.
+2. Next, open the `USER INTERFACE` tab and find the `MINIMIZE HUD` control.
 3. Set a `SECONDARY` key for the `MINIMIZE HUD` control.
     1. Enter any key combination with either `Ctrl`, `Shift`, or `Alt`. So for example `Ctrl + E` or `Shift + A` will do. **This is important, otherwise it won't work!**
 
