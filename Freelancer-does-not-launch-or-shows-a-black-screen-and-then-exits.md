@@ -23,7 +23,7 @@ If none of these solutions worked, please contact us on our Discord server; we'l
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
 
-## Possible solution #7
+## Possible solution #6
 NOTE: The instructions in this solution may be difficult to follow.
 
 A crash might occur because one or more features that Freelancer: HD Edition offers do not work on your computer. Perform the following steps:
