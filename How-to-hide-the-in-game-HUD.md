@@ -4,6 +4,7 @@ In vanilla Freelancer, the HUD you have in space can only be minimized, not comp
 2. Next, open the `USER INTERFACE` tab and find the `MINIMIZE HUD` control.
 3. Set a `SECONDARY` key for the `MINIMIZE HUD` control.
     1. Enter any key combination with either `Ctrl`, `Shift`, or `Alt`. So for example `Ctrl + E` or `Shift + A` will do. **This is important, otherwise it won't work!**
+4. Save changes.
 
 ![image](https://user-images.githubusercontent.com/45081813/187798733-e236cceb-79ff-484d-8748-ae876e5cab2b.png)
 
