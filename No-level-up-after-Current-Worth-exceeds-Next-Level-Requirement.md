@@ -1,6 +1,12 @@
 Players who started a vanilla playthrough on Freelancer 1.0 and continue with the HD Edition are likely to run into an issue where they can't progress to the next level. This is caused by an internal mission number change in the official Freelancer 1.1 patch, which is included in HD Edition.
 
-There are two possible solutions to this problem:
+## Tool
+A tool called [FL Save Convert](https://github.com/dmutlu/fl_convert) has been created that can automatically fix any save file that suffers from this issue. Simply select your latest save file using this tool and let it fix your save. Download the latest version here of FL Save Convert here: https://github.com/dmutlu/fl_convert/releases.
+
+![FL Save Convert](https://user-images.githubusercontent.com/16562693/193679734-0f421fc9-dbba-407d-8b82-dfb09219d6de.png)
+
+## Manual fixes
+Besides FL Save Convert, there are also two solutions that require you to perform a few manual steps.
 1. Fix your own save file manually.
 2. Restart your playthrough with "New Game" on HD Edition or the 1.1 patch.
 
