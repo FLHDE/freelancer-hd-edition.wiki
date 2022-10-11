@@ -6,7 +6,7 @@ A tool called [FL Save Convert](https://github.com/dmutlu/fl_convert) has been c
 ![FL Save Convert](https://user-images.githubusercontent.com/16562693/193679734-0f421fc9-dbba-407d-8b82-dfb09219d6de.png)
 
 ## Manual fixes
-Besides FL Save Convert, there are also two solutions that require you to perform a few manual steps.
+Besides FL Save Convert, there are two other solutions that require you to perform a few manual steps.
 1. Fix your own save file manually.
 2. Restart your playthrough with "New Game" on HD Edition or the 1.1 patch.
 
