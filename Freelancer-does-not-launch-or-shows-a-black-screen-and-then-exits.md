@@ -31,6 +31,7 @@ A crash might occur because one or more features that Freelancer: HD Edition off
 1. Reproduce the crash.
 2. In your Windows start menu, search for a program called `Event Viewer`. It may have a different name if your Windows installation is set to another language.
 3. Go to Windows Logs -> Application.
+4. Make sure the list you see is sorted by Date and Time (newest first).
 
 ![image](https://user-images.githubusercontent.com/45081813/185439365-b8869c3c-dd6f-475a-8ff8-8d7a8284b3b6.png)
 
