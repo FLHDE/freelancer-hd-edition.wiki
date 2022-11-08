@@ -1,4 +1,4 @@
-Freelancer: HD Edition includes many different enhancements to improve the vanilla gameplay experience as much as possible. Unfortunately this specific combination of enhancements won't work on your setup. Follow the instructions in each of the following possible solutions until the issue has been resolved.
+Freelancer: HD Edition includes many different enhancements to improve the vanilla gameplay experience as much as possible. Unfortunately this specific combination of enhancements may not work on your setup. Follow the instructions in each of the following possible solutions until the issue has been resolved.
 
 ## Possible solution #1
 
