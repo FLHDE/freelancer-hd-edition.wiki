@@ -20,6 +20,7 @@
 
 ## Informative
 * [Known issues](https://github.com/BC46/freelancer-hd-edition/wiki/Known-issues)
+* [FAQ](https://github.com/BC46/freelancer-hd-edition/wiki/FAQ)
 
 ## Legacy
 * [How to install Freelancer: HD Edition in offline mode
