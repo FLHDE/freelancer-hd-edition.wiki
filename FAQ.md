@@ -1,5 +1,7 @@
 This page answers a bunch of frequently asked questions.
 
+## Table of contents
+
 1. [Is Freelancer: HD Edition compatible with other mods?](#is-freelancer-hd-edition-compatible-with-other-mods)
 2. [Can the installer options be modified after installing Freelancer: HD Edition?](#can-the-installer-options-be-modified-after-installing-freelancer-hd-edition)
 3. [Can I play on vanilla servers with Freelancer: HD Edition?](#can-i-play-on-vanilla-servers-with-freelancer-hd-edition)
