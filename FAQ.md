@@ -11,6 +11,7 @@ This page answers a bunch of frequently asked questions.
 7. [Can I see the Freelancer: HD Edition installer source code?](#can-i-see-the-freelancer-hd-edition-installer-source-code)
 8. [Could you add an open source license to Freelancer: HD Edition?](#could-you-add-an-open-source-license-to-freelancer-hd-edition)
 9. [After installing Freelancer: HD Edition, my antivirus keeps saying one of the files is classified as a virus. What do I do?](#after-installing-freelancer-hd-edition-my-antivirus-keeps-saying-one-of-the-files-is-classified-as-a-virus-what-do-i-do)
+<br><br>
 
 ## Is Freelancer: HD Edition compatible with other mods?
 At this time it's not; we've made the decision to enhance other gameplay aspects of Freelancer besides textures. As a result, all changes combined aren't compatible with most total conversion mods.
