@@ -11,6 +11,7 @@ This page answers a bunch of frequently asked questions.
 7. [Can I see the Freelancer: HD Edition installer source code?](#can-i-see-the-freelancer-hd-edition-installer-source-code)
 8. [Could you add an open source license to Freelancer: HD Edition?](#could-you-add-an-open-source-license-to-freelancer-hd-edition)
 9. [After installing Freelancer: HD Edition, my antivirus keeps saying one of the files is classified as a virus. What do I do?](#after-installing-freelancer-hd-edition-my-antivirus-keeps-saying-one-of-the-files-is-classified-as-a-virus-what-do-i-do)
+10. [Does Freelancer: HD Edition work on Linux?](#does-freelancer-hd-edition-work-on-linux)
 <br><br>
 
 ## Is Freelancer: HD Edition compatible with other mods?
@@ -64,3 +65,6 @@ This is definitely a false positive since Freelancer: HD Edition doesn't contain
 
 One solution is to add Freelancer: HD Edition's installation directory to your antivirus' exclusion list. If you don't trust it for whatever reason, most of the time you can simply delete the file in question and play the mod without it.
 <br><br>
+
+## Does Freelancer: HD Edition work on Linux?
+We did our best to make Freelancer: HD Edition compatible with as many systems as possible even Linux. However, if you decide to use this mod with Linux, your mileage may vary. From our testing the mod works best when using Lutris. If you experience any compatibility issues, the hints in the warning message box you'll see at the start of the installation might be useful.
