@@ -67,4 +67,4 @@ One solution is to add Freelancer: HD Edition's installation directory to your a
 <br><br>
 
 ## Does Freelancer: HD Edition work on Linux?
-We did our best to make Freelancer: HD Edition compatible with as many systems as possible even Linux. However, if you decide to use this mod with Linux, your mileage may vary. From our testing the mod works best when using Lutris. If you experience any compatibility issues, the hints in the warning message box you'll see at the start of the installation might be useful.
+We did our best to make Freelancer: HD Edition compatible with as many systems as possible, even Linux systems. However, if you decide to use this mod with Linux, your mileage may vary. From our testing the mod works best when using Lutris. If you experience any compatibility issues, the hints in the warning message box you'll see at the start of the installation might be useful.
