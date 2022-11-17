@@ -34,7 +34,7 @@ Though please keep in mind that Freelancer: HD Edition offers some visual enhanc
 <br><br>
 
 ## I've found a bug or other issue. What's the best way to report it?
-Either [create an issue on this GitHub repository](https://github.com/BC46/freelancer-hd-edition/issues/new), or let us know on our Discord server:
+Please first check [our wiki](https://github.com/BC46/freelancer-hd-edition/wiki) if the issue is already known, or if there's already a simple troubleshooting guide to fixing it. If there isn't, either [create an issue on this GitHub repository](https://github.com/BC46/freelancer-hd-edition/issues/new), or let us know on our Discord server:
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
 <br><br>
