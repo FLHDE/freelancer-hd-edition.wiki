@@ -6,7 +6,7 @@ This page answers a bunch of frequently asked questions.
 2. [Can the installer options be modified after installing Freelancer: HD Edition?](#can-the-installer-options-be-modified-after-installing-freelancer-hd-edition)
 3. [Can I play on vanilla servers with Freelancer: HD Edition?](#can-i-play-on-vanilla-servers-with-freelancer-hd-edition)
 4. [I've found a bug or other issue. What's the best way to report it?](#ive-found-a-bug-or-other-issue-whats-the-best-way-to-report-it)
-5. [Will new content e.g. new systems, ships, bases, factions, equipment ever be added to Freelancer: HD Edition?](https://github.com/BC46/freelancer-hd-edition/wiki/FAQ/_edit#will-new-content-eg-new-systems-ships-bases-factions-equipment-ever-be-added-to-freelancer-hd-edition)
+5. [Will new content e.g. new systems, ships, bases, factions, equipment ever be added to Freelancer: HD Edition?](#will-new-content-eg-new-systems-ships-bases-factions-equipment-ever-be-added-to-freelancer-hd-edition)
 6. [Can I use some of Freelancer: HD Edition's textures in my own Freelancer mod?](#can-i-use-some-of-freelancer-hd-editions-textures-in-my-own-freelancer-mod)
 7. [What's the quickest and easiest way to contact the developers of this mod?](#whats-the-quickest-and-easiest-way-to-contact-the-developers-of-this-mod)
 8. [Can I see the Freelancer: HD Edition installer source code?](#can-i-see-the-freelancer-hd-edition-installer-source-code)
