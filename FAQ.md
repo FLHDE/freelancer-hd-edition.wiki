@@ -22,7 +22,7 @@ However, we've had some ideas to create a dynamic configurator tool which will a
 <br><br>
 
 ## Can the installer options be modified after installing Freelancer: HD Edition?
-Unfortunately not. The only way to modify the options post-install is to do it all manually. Depending on the option this may or may not be a big hassle.
+Unfortunately not. The only way to modify the options post-install is to do it all manually. Depending on the option this may or may not be a big hassle. Therefore, reinstalling the mod may be the easiest way.
 
 We are working on a mod launcher which allows you to change every single option before launching the game. However, it's still far from finished.
 <br><br>
