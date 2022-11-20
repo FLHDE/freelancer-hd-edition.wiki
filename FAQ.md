@@ -42,7 +42,7 @@ Please first check [our wiki](https://github.com/BC46/freelancer-hd-edition/wiki
 ## Will new content e.g. new systems, ships, bases, factions, equipment ever be added to Freelancer: HD Edition? 
 Not at this time since the main goal of this project is to enhance the gameplay experience as much as possible while still remaining compatibility with vanilla Freelancer. Major changes such as adding new ships or modifying bases would most likely result in the mod no longer being compatible with vanilla servers. Though we might incorporate a few of those changes as an optional extension after the main project is finished. However, we can't promise anything at the moment.
 
-If you're looking major content additions to Freelancer, please have a look at some of the other awesome Freelancer mods on Mod DB: https://www.moddb.com/games/freelancer/mods
+If you're looking for major content additions to Freelancer, please have a look at some of the other awesome Freelancer mods on Mod DB: https://www.moddb.com/games/freelancer/mods
 <br><br>
 
 ## Can I use some of Freelancer: HD Edition's textures in my own Freelancer mod?
