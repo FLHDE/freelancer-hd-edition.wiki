@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/45081813/185217226-30b950fb-8a44-4ed0-ae79-fb0a86a06107.png)
 
-However, the MSAA and Anisotropic Filtering can still be applied manually after the installation. **N.B. This will only work if you have enabled either the dgVoodoo or DxWrapper Graphics API when installing this mod!**
+However, MSAA and Anisotropic Filtering can still be applied manually after the installation. **N.B. This will only work if you have enabled either the dgVoodoo or DxWrapper Graphics API when installing this mod!**
 
 ## dgVoodoo
 1. Open the `EXE` folder where Freelancer: HD Edition has been installed
