@@ -10,6 +10,8 @@ Rename the `SinglePlayer` folder to anything you want, e.g. `SinglePlayer_bak`. 
 It's also good to know that there's an option in the installer that will ensure save files are saved in a different folder. Enabling this may help resolve conflicts when having multiple mods installed simultaneously. 
 
 ## Possible solution #2
+**If vanilla Freelancer runs without issues for you, feel free to skip this solution.**
+
 If you're on Windows 10 or 11, you need to have DirectPlay enabled in order to play Freelancer.
 
 Go to Control Panel -> Programs -> Turn Windows features on or off, and ensure `DirectPlay` under `Legacy Components` is checked.
