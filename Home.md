@@ -2,6 +2,7 @@
 
 ## Troubleshooting
 * [Freelancer does not launch or shows a black screen and then exits](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-does-not-launch-or-shows-a-black-screen-and-then-exits)
+* [Runtime error during mod installation](https://github.com/BC46/freelancer-hd-edition/wiki/Runtime-error-during-mod-installation)
 * [Random 60 FPS locks and/or stutters during gameplay](https://github.com/BC46/freelancer-hd-edition/wiki/Random-60-FPS-locks-and-or-stutters-during-gameplay)
 * [dgVoodoo locks FPS or refresh rate to 60](https://github.com/BC46/freelancer-hd-edition/wiki/dgVoodoo-locks-FPS-or-refresh-rate-to-60)
 * [No level up after Current Worth exceeds Next Level Requirement](https://github.com/BC46/freelancer-hd-edition/wiki/No-level-up-after-Current-Worth-exceeds-Next-Level-Requirement)
@@ -10,7 +11,6 @@
 * [Performance issues](https://github.com/BC46/freelancer-hd-edition/wiki/Performance-issues)
 * [Lighting bug inside bases](https://github.com/BC46/freelancer-hd-edition/wiki/Lighting-bug-inside-bases)
 * [Slight input latency](https://github.com/BC46/freelancer-hd-edition/wiki/Slight-input-latency)
-* [Runtime error during mod installation](https://github.com/BC46/freelancer-hd-edition/wiki/Runtime-error-during-mod-installation)
 
 ## Tutorials
 * [Freelancer: HD Edition installation instructions](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer:-HD-Edition-installation-instructions)
