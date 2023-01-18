@@ -71,6 +71,8 @@ We wish this would've been easier said than done. Unfortunately due to the fact 
 This is definitely a false positive since Freelancer: HD Edition doesn't contain any viruses. If our true intention was to infect as many systems as possible with viruses, the last thing we'd probably think of is doing that via a Freelancer mod.
 
 One solution is to add Freelancer: HD Edition's installation directory to your antivirus' exclusion list. If you don't trust it for whatever reason, most of the time you can simply delete the file in question and play the mod without it.
+
+For more information about antivirus-related issues with Freelancer: HD Edition, please read this: https://github.com/BC46/freelancer-hd-edition/wiki/Runtime-error-during-mod-installation#antivirus-issues
 <br><br>
 
 ## Does Freelancer: HD Edition work on Linux?
