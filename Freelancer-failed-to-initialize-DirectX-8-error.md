@@ -2,7 +2,11 @@
 
 This error is often caused by the fact that the main GPU doesn't support the selected Anti Aliasing or Anisotropic Filtering settings. Usually this happens because an older generation of integrated graphics from Intel or AMD has been selected instead of the dedicated GPU.
 
-If you have a dedicated NVIDIA or AMD GPU that definitely supports Anti Aliasing and Anisotropic Filtering, please make sure this GPU is actually utilized when loading Freelancer: HD Edition. Visit this link to see how to do this: https://www.ubisoft.com/en-us/help/connectivity-and-performance/article/switching-to-the-computers-dedicated-gpu/000062995.
+If you have a dedicated NVIDIA or AMD GPU that definitely supports Anti Aliasing and Anisotropic Filtering, please make sure this GPU is actually utilized when loading Freelancer: HD Edition. Visit these links to see how to do this:
+
+* If you have an AMD graphics card - https://www.amd.com/en/support/kb/faq/gpu-110
+
+* If you have an NVIDIA graphics card - https://nvidia.custhelp.com/app/answers/detail/a_id/5035/kw/nvidia%20control%20panel/related/1
 
 If you do not have a dedicated GPU that supports Anti Aliasing or Anisotropic Filtering, please reinstall the mod and ensure those options are disabled.
 
