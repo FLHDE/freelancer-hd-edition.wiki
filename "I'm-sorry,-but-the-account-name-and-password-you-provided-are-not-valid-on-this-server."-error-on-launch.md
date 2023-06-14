@@ -14,4 +14,4 @@ If the game runs without issues after performing these steps, we would really ap
 This is an issue that only a very few amount of players have reported since the release of Freelancer: HD Edition version 0.5, making this bug very rare. Because of this, we have unfortunately not been able to find the root cause of the issue yet, hence we can't properly fix it. It would be amazing if you could help us figure it out!
 
 ## Alternative solution
-If the above didn't help, it might be possible that the game doesn't have permission to read/write any save files. Try running Freelancer: HD Edition as an administrator. If this didn't help either, please contact us on Discord with the link mentioned above.
+If the above didn't help, it might be possible that the game doesn't have permission to read/write any save files. Try running Freelancer: HD Edition as an administrator. If this doesn't help either, please contact us on Discord with the link mentioned above.
