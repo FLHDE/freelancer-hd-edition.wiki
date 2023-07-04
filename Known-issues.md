@@ -1,6 +1,6 @@
 This is a list of known Freelancer-related issues that are too difficult to fix.
 
-### Incorrect main menu button alignment on 1440p and 4K resolutions
+## Incorrect main menu button alignment on 1440p and 4K resolutions
 ![image](https://user-images.githubusercontent.com/45081813/195143695-814ca073-95e6-4656-9936-2e102cfb1b76.png)
 
 In the main menu the buttons do not have the same positions as the accompanying clickable area. This is a Freelancer scaling issue because the game doesn't officially support such high resolutions. It only happens in the main menu as far as we know, so it's not a huge deal.
