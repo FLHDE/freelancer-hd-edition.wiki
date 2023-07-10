@@ -6,4 +6,4 @@ If you're playing Freelancer: HD Edition in borderless windowed mode, you may ha
 2. Extract the zip and put the `dinput8.dll` file in the `EXE` folder of your Freelancer: HD Edition installation.
 3. That's it!
 
-If the issue still persists after installing the fix, please reinstall the mod and choose fullscreen mode instead of borderless windowed mode in the options. Unfortunately we cannot guarantee the stability of the borderless windowed mode at this time (it's an experimental feature).
+If the issue still persists after installing the fix, please reinstall the mod and choose fullscreen mode instead of borderless windowed mode in the options. Unfortunately we cannot guarantee the stability of the borderless windowed mode at this time as it's an experimental feature.
