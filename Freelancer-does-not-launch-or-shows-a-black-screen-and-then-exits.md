@@ -29,13 +29,16 @@ If neither installing the Microsoft Visual C++ Redistributable package nor choos
 Please ensure you installed Freelancer: HD Edition with a clean Freelancer installation. If unsure, uninstall Freelancer and make sure all the installation files have been deleted. Next reinstall Freelancer and the HD Edition.
 
 ## Possible solution #5
+There is a possibility that an antivirus program is interfering with the installation process. As a result, the installer may not be able to modify or replace files properly. If you have any antivirus software running, try temporarily disabling it during the installation to see if that helps.
+
+## Possible solution #6
 If none of these solutions worked, please contact us on our Discord server; we'll help you out.
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
 
 If you do this, please mention that you've already looked at this page, because this is usually the first thing we'll ask.
 
-## Possible solution #6
+## Possible solution #7
 NOTE: The instructions in this solution may be difficult to follow.
 
 A crash might occur because one or more features that Freelancer: HD Edition offers do not work on your computer. Perform the following steps:
