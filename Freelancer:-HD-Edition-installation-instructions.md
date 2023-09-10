@@ -6,7 +6,7 @@ This tutorial page will show you how to install Freelancer: HD Edition. The regu
 
 
 ## Simple installation (not recommended)
-**N.B. We only recommend using this option if the installer isn't working properly for you. By performing a simple installation, the mod will work, but you'll miss out on a ton of custom options that drastically improve the gameplay experience.**
+**N.B. We only recommend using this option if the installer isn't working properly for you. By performing a simple installation, the mod will work, but you'll miss out on a ton of custom options and features that drastically improve the gameplay experience.**
 
 1. Ensure you have a clean Freelancer installation on your PC
 2. Download the mod zip from any of the following hosts:
