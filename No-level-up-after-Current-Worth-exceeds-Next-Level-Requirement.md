@@ -13,5 +13,5 @@ Besides FL Save Convert, there are two other solutions that require you to perfo
 2. Restart your playthrough with "New Game" on HD Edition or the 1.1 patch.
 
 For option 1, follow the instructions from this post to resolve the issue:
-https://the-starport.net/freelancer/forum/viewtopic.php?post_id=20878#forumpost20878.
+https://the-starport.com/forums/topic/2263/freelancer-mission-glitch/7?_=1702658949877&lang=en-GB.
 NOTE: Since Freelancer: HD Edition v0.6, your save games are not encoded by default. Therefore, you can edit your own save files right away without having to decode them. If for some reason your save files are still encoded, you need to decode them manually with FlCodec, which you can download [here](http://adoxa.altervista.org/freelancer/tools.html#flcodec).
