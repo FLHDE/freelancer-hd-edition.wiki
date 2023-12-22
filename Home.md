@@ -2,6 +2,7 @@
 
 ## Troubleshooting
 * [Freelancer does not launch or shows a black screen and then exits](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-does-not-launch-or-shows-a-black-screen-and-then-exits)
+* [Spawned in Omicron Major when starting a new game](https://github.com/BC46/freelancer-hd-edition/wiki/Spawned-in-Omicron-Major-when-starting-a-new-game)
 * [Runtime error during mod installation](https://github.com/BC46/freelancer-hd-edition/wiki/Runtime-error-during-mod-installation)
 * [Random 60 FPS locks and/or stutters during gameplay](https://github.com/BC46/freelancer-hd-edition/wiki/Random-60-FPS-locks-and-or-stutters-during-gameplay)
 * [Mouse stuttering and snapping in borderless windowed mode](https://github.com/BC46/freelancer-hd-edition/wiki/Mouse-stuttering-and-snapping-in-borderless-windowed-mode)
