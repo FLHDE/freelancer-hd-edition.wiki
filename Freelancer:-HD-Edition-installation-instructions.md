@@ -15,6 +15,7 @@ This tutorial page will show you how to install Freelancer: HD Edition. The regu
         1. NOTE: Downloading from the `GitHub` host will sometimes result in an incomplete download! Use the `archive.org` host for guaranteed correct downloads.
 3. Open the zip and extract all of the content inside the `freelancer-hd-edition-0.6` folder to your Freelancer installation directory
     1. Make sure you allow all files to be overwritten
+4. Install the Microsoft Visual C++ Redistributable X86 package from this site: https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist
 
 ## Issues
 If you encounter any issues during the mod installation, have a look at the troubleshooting pages here: https://github.com/BC46/freelancer-hd-edition/wiki
