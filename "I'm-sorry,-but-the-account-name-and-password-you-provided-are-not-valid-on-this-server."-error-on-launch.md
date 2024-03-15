@@ -1,7 +1,16 @@
 ![image](https://user-images.githubusercontent.com/45081813/185227818-7d2d3326-84d2-4b24-853f-f435342c7f96.png)
 
-If you see this message when launching Freelancer: HD Edition, perform the following steps:
+### Solution 1
 
+If you see this message when launching Freelancer: HD 
+Edition, follow these steps:
+1. Download the following zip file: [flplusplus_no_savegame_hooks.zip](https://github.com/BC46/freelancer-hd-edition/files/14616065/flplusplus_no_savegame_hooks.zip).
+2. Extract the zip file inside the `EXE` folder of your HD Edition installation directory.
+   1. This should replace the existing `flplusplus.dll` file you previously had in this folder. 
+
+### Solution 2
+
+If you still experience this issue after following the above steps, try this:
 1. Inside the `EXE` folder of your HD Edition installation directory, open the `dacom.ini` file. 
 2. Inside this file, below `[Libraries]` on line 35, you should have `flplusplus.dll`.
 3. Simply put a semicolon in front of this line; so it should now look like `;flplusplus.dll`.
