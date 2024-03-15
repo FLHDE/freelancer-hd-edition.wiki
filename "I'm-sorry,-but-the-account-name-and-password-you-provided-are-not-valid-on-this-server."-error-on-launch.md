@@ -6,7 +6,7 @@ If you see this message when launching Freelancer: HD
 Edition, follow these steps:
 1. Download the following zip file: [flplusplus_no_savegame_hooks.zip](https://github.com/BC46/freelancer-hd-edition/files/14616065/flplusplus_no_savegame_hooks.zip).
 2. Extract the zip file inside the `EXE` folder of your HD Edition installation directory.
-   1. This should replace the existing `flplusplus.dll` file you previously had in this folder. 
+   1. This should replace the existing `flplusplus.dll` in this folder. 
 
 ### Solution 2
 
