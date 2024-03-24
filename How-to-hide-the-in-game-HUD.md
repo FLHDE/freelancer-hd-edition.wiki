@@ -1,4 +1,4 @@
-In vanilla Freelancer, the HUD you have in space can only be minimized, not completely hidden. Luckily Freelancer: HD Edition comes with a plugin that allows you to actually hide it! This tutorial will show you how to use it.
+In vanilla Freelancer, the HUD you have in space can only be minimized, not completely hidden. Luckily Freelancer: HD Edition comes with a plugin that allows you to actually hide it! This tutorial will show you how it works.
 
 1. In Freelancer, go to `OPTIONS` -> `CONTROLS`.
 2. Next, open the `USER INTERFACE` tab and find the `MINIMIZE HUD` control.
