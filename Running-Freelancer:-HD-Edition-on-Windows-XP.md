@@ -1,0 +1,9 @@
+It is not recommended to run Freelancer: HD Edition on Windows XP since the mod specifically focusses on supporting modern operating systems and running smoothly on there. If you tried to run the mod on Windows XP regardless, you may have seen the following error message:
+
+![image](https://github.com/BC46/freelancer-hd-edition/assets/45081813/d2f42ddc-7cc5-481f-bdee-78dd9541194a)
+
+To fix this, in the EXE folder of Freelancer: HD Edition installation directory, delete the `dinput8.dll` file. Freelancer: HD Edition should now run, but you may still encounter the following error message when launching the game:
+
+![image](https://github.com/BC46/freelancer-hd-edition/assets/45081813/572f7da6-f7b8-4393-9893-55f1027600d0)
+
+Despite this message, the game still runs without issues. Though you can get rid of the error message by deleting the `flplusplus.dll` file in the EXE folder of your Freelancer: HD Edition installation directory. flplusplus is a nice plugin that adds some additional features to the game, but unfortunately it is targeted towards later versions of MSVC, which are not supported on Windows XP.
