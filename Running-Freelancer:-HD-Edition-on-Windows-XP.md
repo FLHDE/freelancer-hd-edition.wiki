@@ -6,4 +6,4 @@ To fix this, in the EXE folder of Freelancer: HD Edition installation directory,
 
 ![image](https://github.com/BC46/freelancer-hd-edition/assets/45081813/572f7da6-f7b8-4393-9893-55f1027600d0)
 
-Despite this message, the game still runs without issues. Though you can get rid of the error message by deleting the `flplusplus.dll` file in the EXE folder of your Freelancer: HD Edition installation directory. flplusplus is a nice plugin that adds some additional features to the game, but unfortunately it is targeted towards later versions of MSVC, which are not supported on Windows XP.
+Despite this message, the game still runs without issues. Though you can get rid of the error message by deleting the `flplusplus.dll` file in the EXE folder of your Freelancer: HD Edition installation directory. flplusplus is a nice plugin that adds some additional features to the game, but it is targeted towards later versions of MSVC, which are unfortunately not supported on Windows XP.
