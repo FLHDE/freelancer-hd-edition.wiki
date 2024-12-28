@@ -3,22 +3,27 @@ This page answers a bunch of frequently asked questions.
 ## Table of contents
 
 1. [Is Freelancer: HD Edition compatible with other mods?](#is-freelancer-hd-edition-compatible-with-other-mods)
-2. [Can the installer options be modified after installing Freelancer: HD Edition?](#can-the-installer-options-be-modified-after-installing-freelancer-hd-edition)
-3. [Can I play on vanilla servers with Freelancer: HD Edition?](#can-i-play-on-vanilla-servers-with-freelancer-hd-edition)
-4. [I've found a bug or other issue. What's the best way to report it?](#ive-found-a-bug-or-other-issue-whats-the-best-way-to-report-it)
-5. [Will new content e.g. new systems, ships, bases, factions, equipment ever be added to Freelancer: HD Edition?](#will-new-content-eg-new-systems-ships-bases-factions-equipment-ever-be-added-to-freelancer-hd-edition)
-6. [Can I use some of Freelancer: HD Edition's textures in my own Freelancer mod?](#can-i-use-some-of-freelancer-hd-editions-textures-in-my-own-freelancer-mod)
-7. [What's the quickest and easiest way to contact the developers of this mod?](#whats-the-quickest-and-easiest-way-to-contact-the-developers-of-this-mod)
-8. [Can I see the Freelancer: HD Edition installer source code?](#can-i-see-the-freelancer-hd-edition-installer-source-code)
-9. [Could you add an open source license to Freelancer: HD Edition?](#could-you-add-an-open-source-license-to-freelancer-hd-edition)
-10. [After installing Freelancer: HD Edition, my antivirus keeps saying one of the files is classified as a virus. What do I do?](#after-installing-freelancer-hd-edition-my-antivirus-keeps-saying-one-of-the-files-is-classified-as-a-virus-what-do-i-do)
-11. [Does Freelancer: HD Edition work on Linux?](#does-freelancer-hd-edition-work-on-linux)
+2. [Do I need to install any patches before or after installing Freelancer: HD Edition?](#do-i-need-to-install-any-patches-before-or-after-installing-freelancer-hd-edition)
+3. [Can the installer options be modified after installing Freelancer: HD Edition?](#can-the-installer-options-be-modified-after-installing-freelancer-hd-edition)
+4. [Can I play on vanilla servers with Freelancer: HD Edition?](#can-i-play-on-vanilla-servers-with-freelancer-hd-edition)
+5. [I've found a bug or other issue. What's the best way to report it?](#ive-found-a-bug-or-other-issue-whats-the-best-way-to-report-it)
+6. [Will new content e.g. new systems, ships, bases, factions, equipment ever be added to Freelancer: HD Edition?](#will-new-content-eg-new-systems-ships-bases-factions-equipment-ever-be-added-to-freelancer-hd-edition)
+7. [Can I use some of Freelancer: HD Edition's textures in my own Freelancer mod?](#can-i-use-some-of-freelancer-hd-editions-textures-in-my-own-freelancer-mod)
+8. [What's the quickest and easiest way to contact the developers of this mod?](#whats-the-quickest-and-easiest-way-to-contact-the-developers-of-this-mod)
+9. [Can I see the Freelancer: HD Edition installer source code?](#can-i-see-the-freelancer-hd-edition-installer-source-code)
+10. [Could you add an open source license to Freelancer: HD Edition?](#could-you-add-an-open-source-license-to-freelancer-hd-edition)
+11. [After installing Freelancer: HD Edition, my antivirus keeps saying one of the files is classified as a virus. What do I do?](#after-installing-freelancer-hd-edition-my-antivirus-keeps-saying-one-of-the-files-is-classified-as-a-virus-what-do-i-do)
+12. [Does Freelancer: HD Edition work on Linux?](#does-freelancer-hd-edition-work-on-linux)
 <br><br>
 
 ## Is Freelancer: HD Edition compatible with other mods?
 At this time it's not; we've made the decision to enhance other gameplay aspects of Freelancer besides textures. As a result, all changes combined aren't compatible with most total conversion mods.
 
 However, we've had some ideas to create a dynamic configurator tool which will allow you to select which components of Freelancer: HD Edition you'd like to install. This way making the mod compatible with other mods will be much easier.
+<br><br>
+
+## Do I need to install any patches before or after installing Freelancer: HD Edition?
+Not at all. When installing Freelancer: HD Edition, all you need is an unmodified copy of vanilla Freelancer. After successfully installing Freelancer: HD Edition, your mod installation will include everything you need out of the box. The mod is built on top of the official 1.1 patch and JFLP which is the successor to the unofficial 1.4 patch and SDK/Quickfix. Moreover, the mod includes almost every known vanilla game bug fix and quality of life improvement. Applying any of the patches manually to your HD Edition installation will cause these additional bug fixes and improvements to be lost, making your gameplay experience worse.
 <br><br>
 
 ## Can the installer options be modified after installing Freelancer: HD Edition?
