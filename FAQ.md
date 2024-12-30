@@ -62,6 +62,8 @@ Please keep in mind that some elements in this mod are simply copyrighted by som
 Message us on our Discord server:
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
+
+Please do not ask for help via the Mod DB comment section. You most likely won't get an answer due to the site not having a reliable notification system.
 <br><br>
 
 ## Can I see the Freelancer: HD Edition installer source code?
