@@ -19,7 +19,7 @@ However, MSAA and Anisotropic Filtering can still be applied manually after the 
 1. Open the `EXE` folder where Freelancer: HD Edition has been installed
 2. Right-click `dxwrapper.ini`, and open `Properties`
 3. Make sure the attribute `Read-only` is unchecked
-4. Open `dxwrapper.ini` with a text editor as an administrator
+4. Open `dxwrapper.ini` with a text editor
 5. Find line 63 which starts with `AnisotropicFiltering`
     1. Change the number right to the `=` sign to one of the following values:
         1. `0` = Off
