@@ -7,7 +7,7 @@ The Anti-Aliasing option is one of the most heavy on the GPU, especially when pl
 The Bloom ReShade effect is also a very demanding option. Significant spikes in GPU usage can be seen while using it, especially on higher resolutions like `3840x2160`. Disabling it will decrease the GPU usage.
 
 ### #3 High resolution
-Depending on how high the current resolution is, a lower-end system may not be able to handle it too well. If you're playing on a high resolution like `2560x1440` or `3840x2160` with a low framerate, try lowering the resolution first. This can be done in-game in the display settings. Alternatively, you can enter custom resolutions in `Documents/My Games/Freelancer/PerfOptions.ini` under `[Display]`. Keep in mind that whatever resolution you enter here, it needs to be actually selectable in the Windows display settings, otherwise Freelancer can't run with it.
+Depending on how high the current resolution is, a lower-end system may not be able to handle it too well. If you're playing on a high resolution like `2560x1440` or `3840x2160` with a low framerate, try lowering the resolution first. This can be done in-game in the display settings. Alternatively, you can enter custom resolutions in `Documents/My Games/Freelancer/PerfOptions.ini` under `[Display]`. If you run Freelancer in fullscreen mode, keep in mind that whatever resolution you enter here, it needs to be actually selectable in the Windows display settings, otherwise Freelancer can't run with it.
 
 ### #4. Anisotropic Filtering
 In general, Anisotropic Filtering is not a very demanding option. However `16x` can be quite heavy on some lower-end systems. Try lowering it to `4x`, `2x` or completely disabling it to see if that helps.
