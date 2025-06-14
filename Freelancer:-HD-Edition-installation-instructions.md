@@ -9,14 +9,15 @@ This tutorial page will show you how to install Freelancer: HD Edition. The regu
 **N.B. We only recommend using this option if the installer isn't working properly for you. By performing a simple installation, the mod will work, but you'll miss out on a ton of custom options and features that drastically improve the gameplay experience.**
 
 1. Ensure you have a clean Freelancer installation on your PC
-2. Download the mod zip from archive.org: https://archive.org/download/freelancer-hd-edition-0.6/freelancer-hd-edition-0.6.7z
+2. Download the latest mod zip from archive.org: https://archive.org/details/freelancer-hd-edition-0.7
     1. NOTE: DO NOT download the mod zip from GitHub's "Download ZIP" feature under the green "Code" button (on the mod's homepage). This may result in an incomplete download. If you need the latest mod files from GitHub, use the `git clone command`.
-3. Open the zip and extract all of the content inside the `freelancer-hd-edition-0.6` folder to your Freelancer installation directory
-    1. Make sure you allow all files to be overwritten
-4. Install the Microsoft Visual C++ Redistributable X86 package from this site: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version
+3. Extract all of zip's the contents to your Freelancer installation directory
+    1. Make sure you allow all files to be overwritten if prompted
+    2. You can also make a copy of your Freelancer installation directory and extract the files in there such that you still keep your original installation
+4. If you are planning to run a server, it is recommended to install the [Microsoft Visual C++ Redistributable X86 package](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version) if you haven't already. This is required by [FLHook (server enhancement)](https://github.com/TheStarport/FLHook).
 
 ## Issues
-If you encounter any issues during the mod installation, have a look at the troubleshooting pages here: https://github.com/BC46/freelancer-hd-edition/wiki
+If you encounter any issues during the mod installation, have a look at the troubleshooting pages here: https://github.com/BC46/freelancer-hd-edition/wiki.
 
 In case none of those work, join our Discord server and we'll help you out.
 
