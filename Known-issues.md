@@ -6,7 +6,7 @@ This is a list of known Freelancer-related issues that are too difficult to fix.
 This issue occurs because the HUD element is added by a custom plugin. As a result, fixing this is pretty difficult.
 
 
-# Legacy
+# Legacy (issues that have been fixed in the most recent release)
 ## Incorrect main menu button alignment on 1440p and 4K resolutions
 ![image](https://user-images.githubusercontent.com/45081813/195143695-814ca073-95e6-4656-9936-2e102cfb1b76.png)
 
