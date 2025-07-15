@@ -8,12 +8,13 @@ However, MSAA and Anisotropic Filtering can still be applied manually after the 
 1. Open the `EXE` folder where Freelancer: HD Edition has been installed
 2. Right-click `dgVoodoo.conf`, and open `Properties`
 3. Make sure the attribute `Read-only` is unchecked
-4. Open `dgVoodooCpl.exe` as an administrator
-5. Make sure `Config folder / Running instance` is set to the installation directory of Freelancer: HD Edition 
-6. Open the `DirectX` tab
-7. Change the `Texture Filtering` option accordingly
-8. Change the `Antialiasing (MSAA)` option accordingly
-9. Press `Apply` and `OK`
+4. Extract the `dgVoodooCpl.7z` file using an archive program like 7-Zip; the password can be found in the `dgVoodooCpl_password.txt` file
+5. Open `dgVoodooCpl.exe` as an administrator
+6. Make sure `Config folder / Running instance` is set to the installation directory of Freelancer: HD Edition 
+7. Open the `DirectX` tab
+8. Change the `Texture Filtering` option accordingly
+9. Change the `Antialiasing (MSAA)` option accordingly
+10. Press `Apply` and `OK`
 
 ## DxWrapper
 1. Open the `EXE` folder where Freelancer: HD Edition has been installed
