@@ -10,7 +10,7 @@ This tutorial page will show you how to install Freelancer: HD Edition. The regu
 
 1. Ensure you have a clean Freelancer installation on your PC
 2. Download the latest mod zip from archive.org: https://archive.org/details/freelancer-hd-edition-0.7.1
-    1. NOTE: DO NOT download the mod zip from GitHub's "Download ZIP" feature under the green "Code" button (on the mod's homepage). This may result in an incomplete download. If you need the latest mod files from GitHub, use the `git clone command`.
+    1. NOTE: DO NOT download the mod zip from GitHub's "Download ZIP" feature under the green "Code" button (on the mod's homepage). This may result in an incomplete download. If you need the latest mod files from GitHub, use the `git clone` command.
 3. Extract all of zip's the contents to your Freelancer installation directory
     1. Make sure you allow all files to be overwritten if prompted
     2. You can also make a copy of your Freelancer installation directory and extract the files in there such that you still keep your original installation
