@@ -1,4 +1,4 @@
-### NOTE: This tutorial is outdated since the mod now ships with an offline installer out of the box! Download it [here](https://www.moddb.com/mods/freelancer-hd-edition/downloads). This tutorial will be using the online installer.
+### NOTE: This tutorial is outdated since the mod now ships with an offline installer out of the box! Download it [here](https://www.moddb.com/mods/freelancer-hd-edition/downloads). This tutorial will be using the online installer (outdated version).
 
 While using the online installer you may have noticed that the mod needs to be downloaded from an external source. However, it doesn't have to be this way. This tutorial will show you how you can use the online installer's offline functionality.
 
