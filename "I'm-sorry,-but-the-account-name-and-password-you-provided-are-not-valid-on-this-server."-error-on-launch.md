@@ -1,3 +1,5 @@
+### NOTE: This tutorial is outdated since this particular message should no longer be shown on startup as of v0.7.
+
 ![image](https://user-images.githubusercontent.com/45081813/185227818-7d2d3326-84d2-4b24-853f-f435342c7f96.png)
 
 ### Solution 1
