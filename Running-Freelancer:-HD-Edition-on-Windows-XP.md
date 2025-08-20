@@ -1,4 +1,4 @@
-### NOTE: As of v0.7.1, Freelancer: HD Edition should work out of the box on Windows XP, provided a [simple installation](https://github.com/FLHDE/freelancer-hd-edition/wiki/Freelancer:-HD-Edition-installation-instructions#simple-installation-not-recommended) has been performed.
+### NOTE: As of v0.7, Freelancer: HD Edition should work out of the box on Windows XP, provided a [simple installation](https://github.com/FLHDE/freelancer-hd-edition/wiki/Freelancer:-HD-Edition-installation-instructions#simple-installation-not-recommended) has been performed.
 
 It is not recommended to run Freelancer: HD Edition on Windows XP since the mod specifically focusses on supporting modern operating systems and running smoothly on there. If you tried to run the mod on Windows XP regardless, you may have seen the following error message:
 
