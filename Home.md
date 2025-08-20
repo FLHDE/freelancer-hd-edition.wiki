@@ -15,7 +15,6 @@
 * [Lighting bug inside bases](https://github.com/BC46/freelancer-hd-edition/wiki/Lighting-bug-inside-bases)
 * [Slight input latency](https://github.com/BC46/freelancer-hd-edition/wiki/Slight-input-latency)
 * [Freelancer does not store save files](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-does-not-store-save-files)
-* [Running Freelancer: HD Edition on Windows XP](https://github.com/BC46/freelancer-hd-edition/wiki/Running-Freelancer:-HD-Edition-on-Windows-XP)
 
 ## Tutorials
 * [Freelancer: HD Edition installation instructions](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer:-HD-Edition-installation-instructions)
@@ -34,6 +33,8 @@
 ](https://github.com/BC46/freelancer-hd-edition/wiki/How-to-install-Freelancer:-HD-Edition-in-offline-mode)
 * [Ship wireframe not in the correct position with the Advanced Widescreen 16:9 HUD](https://github.com/BC46/freelancer-hd-edition/wiki/Ship-wireframe-not-in-the-correct-position-with-the-Advanced-Widescreen-16:9-HUD)
 * ["I'm sorry, but the account name and password you provided are not valid on this server." error on launch](https://github.com/BC46/freelancer-hd-edition/wiki/%22I'm-sorry,-but-the-account-name-and-password-you-provided-are-not-valid-on-this-server.%22-error-on-launch)
+* [Running Freelancer: HD Edition on Windows XP](https://github.com/BC46/freelancer-hd-edition/wiki/Running-Freelancer:-HD-Edition-on-Windows-XP)
+
 
 ***
 
