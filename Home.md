@@ -11,7 +11,6 @@
 * [Freelancer failed to initialize DirectX 8 error](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-failed-to-initialize-DirectX-8-error)
 * ["Freelancer failed to initialize the save directory" message on startup
 ](https://github.com/FLHDE/freelancer-hd-edition/wiki/%22Freelancer-failed-to-initialize-the-save-directory%22-message-on-startup)
-* ["I'm sorry, but the account name and password you provided are not valid on this server." error on launch](https://github.com/BC46/freelancer-hd-edition/wiki/%22I'm-sorry,-but-the-account-name-and-password-you-provided-are-not-valid-on-this-server.%22-error-on-launch)
 * [Performance issues](https://github.com/BC46/freelancer-hd-edition/wiki/Performance-issues)
 * [Lighting bug inside bases](https://github.com/BC46/freelancer-hd-edition/wiki/Lighting-bug-inside-bases)
 * [Slight input latency](https://github.com/BC46/freelancer-hd-edition/wiki/Slight-input-latency)
@@ -34,6 +33,7 @@
 * [How to install Freelancer: HD Edition in offline mode
 ](https://github.com/BC46/freelancer-hd-edition/wiki/How-to-install-Freelancer:-HD-Edition-in-offline-mode)
 * [Ship wireframe not in the correct position with the Advanced Widescreen 16:9 HUD](https://github.com/BC46/freelancer-hd-edition/wiki/Ship-wireframe-not-in-the-correct-position-with-the-Advanced-Widescreen-16:9-HUD)
+* ["I'm sorry, but the account name and password you provided are not valid on this server." error on launch](https://github.com/BC46/freelancer-hd-edition/wiki/%22I'm-sorry,-but-the-account-name-and-password-you-provided-are-not-valid-on-this-server.%22-error-on-launch)
 
 ***
 
