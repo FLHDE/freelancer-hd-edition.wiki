@@ -1,3 +1,5 @@
+### NOTE: The proposed fix is already included in the mod files as of v0.7.
+
 If you're playing Freelancer: HD Edition in borderless windowed mode, you may have noticed that the mouse may stutter or snap to the borders during gameplay. We have a fix for it, but it hasn't been officially released yet. You can try it out to see if it works for you.
 
 ### Installing the fix
