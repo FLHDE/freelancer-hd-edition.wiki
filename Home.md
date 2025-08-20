@@ -5,7 +5,6 @@
 * [Spawned in Omicron Major when starting a new game](https://github.com/BC46/freelancer-hd-edition/wiki/Spawned-in-Omicron-Major-when-starting-a-new-game)
 * [Runtime error during mod installation](https://github.com/BC46/freelancer-hd-edition/wiki/Runtime-error-during-mod-installation)
 * [Random 60 FPS locks and/or stutters during gameplay](https://github.com/BC46/freelancer-hd-edition/wiki/Random-60-FPS-locks-and-or-stutters-during-gameplay)
-* [Mouse stuttering and snapping in borderless windowed mode](https://github.com/BC46/freelancer-hd-edition/wiki/Mouse-stuttering-and-snapping-in-borderless-windowed-mode)
 * [dgVoodoo locks FPS or refresh rate to 60](https://github.com/BC46/freelancer-hd-edition/wiki/dgVoodoo-locks-FPS-or-refresh-rate-to-60)
 * [No level up after Current Worth exceeds Next Level Requirement](https://github.com/BC46/freelancer-hd-edition/wiki/No-level-up-after-Current-Worth-exceeds-Next-Level-Requirement)
 * [Freelancer failed to initialize DirectX 8 error](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-failed-to-initialize-DirectX-8-error)
@@ -34,7 +33,7 @@
 * [Ship wireframe not in the correct position with the Advanced Widescreen 16:9 HUD](https://github.com/BC46/freelancer-hd-edition/wiki/Ship-wireframe-not-in-the-correct-position-with-the-Advanced-Widescreen-16:9-HUD)
 * ["I'm sorry, but the account name and password you provided are not valid on this server." error on launch](https://github.com/BC46/freelancer-hd-edition/wiki/%22I'm-sorry,-but-the-account-name-and-password-you-provided-are-not-valid-on-this-server.%22-error-on-launch)
 * [Running Freelancer: HD Edition on Windows XP](https://github.com/BC46/freelancer-hd-edition/wiki/Running-Freelancer:-HD-Edition-on-Windows-XP)
-
+* [Mouse stuttering and snapping in borderless windowed mode](https://github.com/BC46/freelancer-hd-edition/wiki/Mouse-stuttering-and-snapping-in-borderless-windowed-mode)
 
 ***
 
