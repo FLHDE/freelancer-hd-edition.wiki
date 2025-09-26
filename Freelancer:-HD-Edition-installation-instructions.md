@@ -11,7 +11,7 @@ This tutorial page will show you how to install Freelancer: HD Edition. The regu
 1. Ensure you have a clean Freelancer installation on your PC
 2. Download the latest mod zip from archive.org: https://archive.org/details/freelancer-hd-edition-0.7.1
     1. NOTE: DO NOT download the mod zip from GitHub's "Download ZIP" feature under the green "Code" button (on the mod's homepage). This may result in an incomplete download. If you need the latest mod files from GitHub, use the `git clone` command.
-3. Extract all of zip's the contents to your Freelancer installation directory
+3. Extract all of the zip's content to your Freelancer installation directory
     1. Make sure you allow all files to be overwritten if prompted
     2. You can also make a copy of your Freelancer installation directory and extract the files in there such that you still keep your original installation
 4. If you are planning to run a server, it is recommended to install the [Microsoft Visual C++ Redistributable X86 package](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version) if you haven't already. This is required by [FLHook (server enhancement)](https://github.com/TheStarport/FLHook). Additionally, make sure your system has the Freelancer fonts installed ([Agency FB](https://github.com/FLHDE/freelancer-hd-edition/blob/main/DATA/FONTS/AGENCYR.TTF), [Agency FB Bold](https://github.com/FLHDE/freelancer-hd-edition/blob/main/DATA/FONTS/AGENCYB.TTF), [and Arial Unicode MS](https://github.com/FLHDE/freelancer-hd-edition/blob/main/DATA/FONTS/ARIALUNI.TTF)). These fonts are automatically loaded when launching Freelancer but not when launching FLServer.
