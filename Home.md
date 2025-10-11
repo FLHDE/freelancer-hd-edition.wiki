@@ -14,6 +14,7 @@
 * [Lighting bug inside bases](https://github.com/BC46/freelancer-hd-edition/wiki/Lighting-bug-inside-bases)
 * [Slight input latency](https://github.com/BC46/freelancer-hd-edition/wiki/Slight-input-latency)
 * [Freelancer does not store save files](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-does-not-store-save-files)
+* [Freelancer: HD Edition Installer does not start](https://github.com/FLHDE/freelancer-hd-edition/wiki/Freelancer:-HD-Edition-Installer-does-not-start)
 
 ## Tutorials
 * [Freelancer: HD Edition installation instructions](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer:-HD-Edition-installation-instructions)
