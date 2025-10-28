@@ -24,7 +24,7 @@ However, we've had some ideas to create a dynamic configurator tool which will a
 <br><br>
 
 ## Do I need to install any patches before or after installing Freelancer: HD Edition?
-Not at all. When installing Freelancer: HD Edition, all you need is an unmodified copy of vanilla Freelancer. After successfully installing Freelancer: HD Edition, your mod installation will include everything you need out of the box. The mod is built on top of the official 1.1 patch and JFLP which is the successor to the unofficial 1.4 patch and SDK/Quickfix. Moreover, the mod includes almost every known vanilla game bug fix and quality of life improvement. Applying any of the patches manually to your HD Edition installation will cause these additional bug fixes and improvements to be lost, making your gameplay experience worse.
+Not at all. When installing Freelancer: HD Edition, all you need is an unmodified copy of vanilla Freelancer. After successfully installing Freelancer: HD Edition, your mod installation will include everything you need out of the box. The mod is built on top of the official 1.1 Patch and Jason's Freelancer Patch (JFLP). The latter is the successor to the Unofficial Patch 1.4 and SDK/Quickfix. Moreover, the mod includes almost every known vanilla game bug fix and quality of life improvement. Applying any patch manually to your HD Edition installation will cause these additional bug fixes and improvements to be lost, making your gameplay experience worse. Furthermore, it can potentially cause unwanted behavior such as bugs and crashes.
 <br><br>
 
 ## I have an older version of Freelancer: HD Edition installed but a new version came out and I want to install that one. Can I install the new version on top of the old version that I already have?
