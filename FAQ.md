@@ -46,7 +46,7 @@ Though please keep in mind that Freelancer: HD Edition offers some visual enhanc
 <br><br>
 
 ## I've found a bug or other issue. What's the best way to report it?
-Please first check [our wiki](https://github.com/BC46/freelancer-hd-edition/wiki) if the issue is already known, or if there's already a simple troubleshooting guide to fixing it. If there isn't, either [create an issue on this GitHub repository](https://github.com/BC46/freelancer-hd-edition/issues/new), or let us know on our Discord server:
+Please first check [our wiki](https://github.com/FLHDE/freelancer-hd-edition/wiki) if the issue is already known, or if there's already a simple troubleshooting guide to fixing it. If there isn't, either [create an issue on this GitHub repository](https://github.com/FLHDE/freelancer-hd-edition/issues/new), or let us know on our Discord server:
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
 <br><br>
@@ -58,7 +58,7 @@ If you're looking for major content additions to Freelancer, please have a look 
 <br><br>
 
 ## Can I use some of Freelancer: HD Edition's textures in my own Freelancer mod?
-All elements listed under the `Content that is free to use in other mods or anything else, no questions asked` tab in the [Related projects section](https://github.com/BC46/freelancer-hd-edition#related-projects) are absolutely free to use in other mods. If you have something more specific, or anything else that is not in this list in mind, please contact us on Discord:
+All elements listed under the `Content that is free to use in other mods or anything else, no questions asked` tab in the [Related projects section](https://github.com/FLHDE/freelancer-hd-edition#related-projects) are absolutely free to use in other mods. If you have something more specific, or anything else that is not in this list in mind, please contact us on Discord:
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
 
@@ -74,7 +74,7 @@ Please do not ask for help via the Mod DB comment section. You most likely won't
 <br><br>
 
 ## Can I see the Freelancer: HD Edition installer source code?
-Yes of course, here's the installer's GitHub page: https://github.com/oliverpechey/Freelancer-hd-edition-install-script.
+Yes of course, here's the installer's GitHub page: https://github.com/FLHDE/freelancer-hd-edition-installer.
 <br><br>
 
 ## Could you add an open source license to Freelancer: HD Edition?
@@ -86,7 +86,7 @@ This is definitely a false positive since Freelancer: HD Edition doesn't contain
 
 One solution is to add Freelancer: HD Edition's installation directory to your antivirus' exclusion list. If you don't trust it for whatever reason, most of the time you can simply delete the file in question and play the mod without it.
 
-For more information about antivirus-related issues with Freelancer: HD Edition, please read this: https://github.com/BC46/freelancer-hd-edition/wiki/Runtime-error-during-mod-installation#antivirus-issues
+For more information about antivirus-related issues with Freelancer: HD Edition, please read this: https://github.com/FLHDE/freelancer-hd-edition/wiki/Runtime-error-during-mod-installation#antivirus-issues
 <br><br>
 
 ## Does Freelancer: HD Edition work on Linux?
