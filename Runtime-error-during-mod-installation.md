@@ -30,4 +30,4 @@ If the issue still persists after applying all the above solutions, please conta
 ## Microsoft Visual C++ Redistributable dependency
 ~~Some features from the mod installer require you to have the Microsoft Visual C++ x86 Redistributable for Visual Studio 2015 package installed. Otherwise some issues may occur during the installation. Download it here: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist. NOTE: Download the latest version for the X86 architecture!~~
 
-Older versions of the installer used to depend on the Microsoft Visual C++ Redistributable. As of version 0.7 however, this is no longer needed. 
+Older versions of the installer used to depend on the Microsoft Visual C++ Redistributable. As of version 0.7 however, the Redistributable should no longer be needed. 
