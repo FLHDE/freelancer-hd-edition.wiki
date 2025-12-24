@@ -4,18 +4,6 @@
 
 However, MSAA and Anisotropic Filtering can still be applied manually after the installation. **N.B. This will only work if you have enabled either the dgVoodoo or DxWrapper Graphics API when installing this mod!**
 
-## dgVoodoo
-1. Open the `EXE` folder where Freelancer: HD Edition has been installed
-2. Right-click `dgVoodoo.conf`, and open `Properties`
-3. Make sure the attribute `Read-only` is unchecked
-4. Extract the `dgVoodooCpl.7z` file using an archive program like 7-Zip; the password can be found in the `dgVoodooCpl_password.txt` file
-5. Open `dgVoodooCpl.exe` as an administrator
-6. Make sure `Config folder / Running instance` is set to the installation directory of Freelancer: HD Edition 
-7. Open the `DirectX` tab
-8. Change the `Texture Filtering` option accordingly
-9. Change the `Antialiasing (MSAA)` option accordingly
-10. Press `Apply` and `OK`
-
 ## DxWrapper
 1. Open the `EXE` folder where Freelancer: HD Edition has been installed
 2. Right-click `dxwrapper.ini`, and open `Properties`
@@ -35,3 +23,15 @@ However, MSAA and Anisotropic Filtering can still be applied manually after the 
         2. `1` = On
 7. Save the file and exit.
     1. If the file doesn't save, try running your text editor as an administrator.
+
+## dgVoodoo
+1. Open the `EXE` folder where Freelancer: HD Edition has been installed
+2. Right-click `dgVoodoo.conf`, and open `Properties`
+3. Make sure the attribute `Read-only` is unchecked
+4. Extract the `dgVoodooCpl.7z` file using an archive program like 7-Zip; the password can be found in the `dgVoodooCpl_password.txt` file
+5. Open `dgVoodooCpl.exe` as an administrator
+6. Make sure `Config folder / Running instance` is set to the installation directory of Freelancer: HD Edition 
+7. Open the `DirectX` tab
+8. Change the `Texture Filtering` option accordingly
+9. Change the `Antialiasing (MSAA)` option accordingly
+10. Press `Apply` and `OK`
