@@ -2,7 +2,6 @@
 
 ## Troubleshooting
 * [Freelancer does not launch or shows a black screen and then exits](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-does-not-launch-or-shows-a-black-screen-and-then-exits)
-* [Spawned in Omicron Major when starting a new game](https://github.com/BC46/freelancer-hd-edition/wiki/Spawned-in-Omicron-Major-when-starting-a-new-game)
 * [Runtime error during mod installation](https://github.com/BC46/freelancer-hd-edition/wiki/Runtime-error-during-mod-installation)
 * [No level up after Current Worth exceeds Next Level Requirement](https://github.com/BC46/freelancer-hd-edition/wiki/No-level-up-after-Current-Worth-exceeds-Next-Level-Requirement)
 * [Freelancer failed to initialize DirectX 8 error](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-failed-to-initialize-DirectX-8-error)
@@ -13,6 +12,7 @@
 * [Slight input latency](https://github.com/BC46/freelancer-hd-edition/wiki/Slight-input-latency)
 * [Freelancer does not store save files](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-does-not-store-save-files)
 * [Freelancer: HD Edition Installer does not start](https://github.com/FLHDE/freelancer-hd-edition/wiki/Freelancer:-HD-Edition-Installer-does-not-start)
+* [Spawned in Omicron Major when starting a new game](https://github.com/BC46/freelancer-hd-edition/wiki/Spawned-in-Omicron-Major-when-starting-a-new-game)
 * [Random 60 FPS locks and/or stutters during gameplay](https://github.com/BC46/freelancer-hd-edition/wiki/Random-60-FPS-locks-and-or-stutters-during-gameplay)
 * [dgVoodoo locks FPS or refresh rate to 60](https://github.com/BC46/freelancer-hd-edition/wiki/dgVoodoo-locks-FPS-or-refresh-rate-to-60)
 
