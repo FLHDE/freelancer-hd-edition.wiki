@@ -55,6 +55,7 @@ Look at the filename of the `Faulting module path`. In this screenshot, it's `d3
 * d3d8.dll
 * d3d9.dll
 * console.dll
+* cyrillic_chat.dll
 * DelayDisplay.dll
 * dxgi.dll
 * dxwrapper.dll
