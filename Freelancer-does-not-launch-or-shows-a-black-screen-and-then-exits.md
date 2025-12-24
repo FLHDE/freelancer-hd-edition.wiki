@@ -1,7 +1,7 @@
 Freelancer: HD Edition includes many different enhancements to improve the vanilla gameplay experience as much as possible. Unfortunately this specific combination of enhancements may not work on your setup. It's also possible there is another issue that causes the game to not run. Follow the instructions in each of the following possible solutions until the issue has been resolved.
 
 ## Possible solution #1
-**If vanilla Freelancer runs without issues for you, feel free to skip this solution.**
+**If vanilla Freelancer runs without issues for you, then you may skip this solution.**
 
 If you're on Windows 10 or 11, you need to have DirectPlay enabled in order to play Freelancer.
 
