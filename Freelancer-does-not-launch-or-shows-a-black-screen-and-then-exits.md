@@ -1,6 +1,22 @@
 Freelancer: HD Edition includes many different enhancements to improve the vanilla gameplay experience as much as possible. Unfortunately this specific combination of enhancements may not work on your setup. It's also possible there is another issue that causes the game to not run. Follow the instructions in each of the following possible solutions until the issue has been resolved.
 
 ## Possible solution #1
+**If vanilla Freelancer runs without issues for you, feel free to skip this solution.**
+
+If you're on Windows 10 or 11, you need to have DirectPlay enabled in order to play Freelancer.
+
+Go to Control Panel -> Programs -> Turn Windows features on or off, and ensure `DirectPlay` under `Legacy Components` is checked.
+
+## Possible solution #2
+Try reinstalling the mod, but on the `Graphics API` page, make sure `dgVoodoo` is not checked. It can cause issues on some PCs.
+
+## Possible solution #3
+Please ensure you installed Freelancer: HD Edition with a clean Freelancer installation. If unsure, uninstall Freelancer and make sure all the installation files have been deleted. Next reinstall Freelancer and the HD Edition.
+
+## Possible solution #4
+There is a possibility that an antivirus program is interfering with the installation process. As a result, the installer may not be able to modify or replace files properly. If you have any antivirus software running, try temporarily disabling it during the installation to see if that helps.
+
+## Possible solution #5
 
 This issue may be caused by save files that still remain from a Freelancer playthrough with a different mod.
 
@@ -9,21 +25,7 @@ Rename the `SinglePlayer` folder to anything you want, e.g. `SinglePlayer_bak`. 
 
 It's also good to know that there's an option in the installer that will ensure save files are saved in a different folder. Enabling this may help resolve conflicts when having multiple mods installed simultaneously. 
 
-## Possible solution #2
-**If vanilla Freelancer runs without issues for you, feel free to skip this solution.**
-
-If you're on Windows 10 or 11, you need to have DirectPlay enabled in order to play Freelancer.
-
-Go to Control Panel -> Programs -> Turn Windows features on or off, and ensure `DirectPlay` under `Legacy Components` is checked.
-
-## Possible solution #3
-Try reinstalling the mod, but on the `Graphics API` page, make sure `dgVoodoo` is not checked. It can cause issues on some PCs.
-
-## Possible solution #4
-Please ensure you installed Freelancer: HD Edition with a clean Freelancer installation. If unsure, uninstall Freelancer and make sure all the installation files have been deleted. Next reinstall Freelancer and the HD Edition.
-
-## Possible solution #5
-There is a possibility that an antivirus program is interfering with the installation process. As a result, the installer may not be able to modify or replace files properly. If you have any antivirus software running, try temporarily disabling it during the installation to see if that helps.
+<!--- Possible solution #5 can be removed since version 0.7.1. includes a fix that prevents malformed/modded save files from causing startup crashes. However, the different save folder option is still good to mention. --->
 
 ## Possible solution #6
 If none of these solutions worked, please contact us on our Discord server; we'll help you out.
