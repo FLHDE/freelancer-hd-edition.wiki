@@ -8,4 +8,4 @@ The best workaround we can currently offer is a different Graphics Renderer whic
 
 <img width="516" height="401" alt="image" src="https://github.com/user-attachments/assets/475fec20-6670-46d5-8e8a-0758c1b71595" />
 
-Simply select either of the three marked options and you should be good to go. We recommend using DxWrapper since it offers the best additional graphical enhancements while also being the most stable option.
+Simply select either of the three marked options and you should be good to go. We recommend using DxWrapper since it offers the best additional graphical enhancements while also being the most stable.
