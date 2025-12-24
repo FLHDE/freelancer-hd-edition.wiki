@@ -12,9 +12,6 @@ Both Freelancer: HD Edition and the accompanied installer don't contain any viru
 
 If you feel skeptical or apprehensive about turning your antivirus off while installing the mod, remember that Freelancer: HD Edition contains no harmful files and that [the installer's source code is public](https://github.com/oliverpechey/Freelancer-hd-edition-install-script), so you can verify that there's no viruses and that the installer does no harm to your computer.
 
-## Microsoft Visual C++ Redistributable dependency
-Some features from the mod installer require you to have the Microsoft Visual C++ x86 Redistributable for Visual Studio 2015 package installed. Otherwise some issues may occur during the installation. Download it here: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist. NOTE: Download the latest version for the X86 architecture!
-
 ## Having modified/read-only Freelancer files
 
 Runtime errors can also occur when either the mod is installed on top of a dirty (modified) Freelancer installation, or when some Freelancer files are marked as "Read-only". You can confirm that by going into your vanilla Freelancer directory and finding the file that's mentioned in the error message. Make sure this file is not set to Read-only.
@@ -28,3 +25,9 @@ Simply do a complete reinstall of Freelancer (make sure the original Freelancer 
 If the issue still persists after applying all the above solutions, please contact us on our Discord server and we'll help you out.
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
+
+
+## Microsoft Visual C++ Redistributable dependency
+~~Some features from the mod installer require you to have the Microsoft Visual C++ x86 Redistributable for Visual Studio 2015 package installed. Otherwise some issues may occur during the installation. Download it here: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist. NOTE: Download the latest version for the X86 architecture!~~
+
+Older versions of the installer used to depend on the Microsoft Visual C++ Redistributable. As of version 0.7 however, this is no longer needed. 
