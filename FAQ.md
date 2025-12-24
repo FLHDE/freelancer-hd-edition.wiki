@@ -54,7 +54,7 @@ Please first check [our wiki](https://github.com/FLHDE/freelancer-hd-edition/wik
 ## Will new content e.g. new systems, ships, bases, factions, equipment ever be added to Freelancer: HD Edition? 
 Not at this time since the main goal of this project is to enhance the gameplay experience as much as possible while still remaining compatibility with vanilla Freelancer. Major changes such as adding new ships or modifying bases would most likely result in the mod no longer being compatible with vanilla servers. Though we might incorporate a few of those changes as an optional extension after the main project is finished. However, we can't promise anything at the moment.
 
-If you're looking for major content additions to Freelancer, please have a look at some of the other awesome Freelancer mods on Mod DB: https://www.moddb.com/games/freelancer/mods
+If you're looking for a list of mods that are compatible with the HD Edition and also add new content, see https://github.com/FLHDE/freelancer-hd-edition?tab=readme-ov-file#recommendations. Moreover, be sure to check out some of the the other awesome Freelancer mods on Mod DB: https://www.moddb.com/games/freelancer/mods.
 <br><br>
 
 ## Can I use some of Freelancer: HD Edition's textures in my own Freelancer mod?
@@ -70,7 +70,7 @@ Message us on our Discord server:
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
 
-Please do not ask for help via the Mod DB comment section. You most likely won't get an answer due to the site not having a reliable notification system.
+Please do not ask for help via the comment section of Mod DB or Nexus Mods. You most likely won't get an answer due to neither site having a (reliable) notification system.
 <br><br>
 
 ## Can I see the Freelancer: HD Edition installer source code?
