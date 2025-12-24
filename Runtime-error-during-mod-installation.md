@@ -1,4 +1,6 @@
-![Runtime error](https://cdn.discordapp.com/attachments/875358322230960149/922279046493134868/unknown.png)
+
+<img width="423" height="229" alt="runtime-error" src="https://github.com/user-attachments/assets/63a47bfc-e135-40ab-b3d6-b2ddd26d1181" />
+
 
 There are multiple possible reasons why a runtime installation may occur while installing Freelancer: HD Edition. This wiki page will mention all the known ones.
 
@@ -20,14 +22,13 @@ Runtime errors can also occur when either the mod is installed on top of a dirty
 
 Simply do a complete reinstall of Freelancer (make sure the original Freelancer directory is fully deleted when uninstalling and after that install again). Next, restart your PC and try installing HD Edition again after that. Also please make sure that the Freelancer directory doesn't contain any running programs.
 
+## Microsoft Visual C++ Redistributable dependency
+~~Some features from the mod installer require you to have the Microsoft Visual C++ x86 Redistributable for Visual Studio 2015 package installed. Otherwise some issues may occur during the installation. Download it here: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist. NOTE: Download the latest version for the X86 architecture!~~
+
+Older versions of the installer used to depend on the Microsoft Visual C++ Redistributable. As of version 0.7 however, the Redistributable should no longer be needed.
+
 ## Other
 
 If the issue still persists after applying all the above solutions, please contact us on our Discord server and we'll help you out.
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
-
-
-## Microsoft Visual C++ Redistributable dependency
-~~Some features from the mod installer require you to have the Microsoft Visual C++ x86 Redistributable for Visual Studio 2015 package installed. Otherwise some issues may occur during the installation. Download it here: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist. NOTE: Download the latest version for the X86 architecture!~~
-
-Older versions of the installer used to depend on the Microsoft Visual C++ Redistributable. As of version 0.7 however, the Redistributable should no longer be needed. 
