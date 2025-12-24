@@ -59,6 +59,9 @@ Look at the filename of the `Faulting module path`. In this screenshot, it's `d3
 * dxgi.dll
 * dxwrapper.dll
 * flplusplus.dll
+* FLSharp.dll
+* gls_workaround.dll
+* Hail.dll
 * HudFacility.dll
 * HUDless.dll
 * HudShift.dll
@@ -66,12 +69,15 @@ Look at the filename of the `Faulting module path`. In this screenshot, it's `d3
 * HudTarget.dll
 * HudWeaponGroups.dll
 * jflp.dll
+* libcurl.dll
+* LightingBugFix.dll
 * MP3codec.dll
 * MPRep.dll
 * MultiIntro.dll
 * numeric.dll
 * ranks.dll
 * storyfactions.dll
+* TargetScreen.dll
 * Territory.dll
 * TurretZoom.dll
 * WheelScroll.dll
