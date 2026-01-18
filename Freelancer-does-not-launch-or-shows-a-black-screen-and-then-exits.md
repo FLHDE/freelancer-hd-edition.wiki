@@ -18,7 +18,7 @@ There is a possibility that an antivirus program is interfering with the install
 
 ## Possible solution #5
 
-This issue may be caused by save files that still remain from a Freelancer playthrough with a different mod.
+This issue may be caused by save files that still remain from a Freelancer playthrough with a different mod. In principle, as of version 0.7.1 of the mod, modded save files should no longer cause the game to crash on startup. If you are still using an older version however, you may need to delete or move away the modded save files.
 
 In your file explorer, go to `Documents/My Games/Freelancer/Accts`.
 Rename the `SinglePlayer` folder to anything you want, e.g. `SinglePlayer_bak`. If this didn't work, you may rename the folder back to `SinglePlayer`.
