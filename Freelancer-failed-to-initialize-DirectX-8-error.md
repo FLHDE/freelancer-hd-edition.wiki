@@ -11,3 +11,8 @@ If you have a dedicated NVIDIA or AMD GPU that definitely supports Anti Aliasing
 If you do not have a dedicated GPU that supports Anti Aliasing or Anisotropic Filtering, please reinstall the mod and ensure those options are disabled.
 
 ![image](https://user-images.githubusercontent.com/45081813/176670745-1b6c1e42-27c7-4284-ad6f-4948b4fc0702.png)
+
+
+If none of this helps, try selecting a different "Graphics API" option (dgVoodoo is known for causing issues most often):
+
+<img width="597" height="492" alt="image" src="https://github.com/user-attachments/assets/bede003c-4f89-4b7e-af20-a68189238a67" />
