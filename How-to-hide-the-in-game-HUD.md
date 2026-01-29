@@ -15,7 +15,9 @@ Once you've followed the steps above, go to space in-game. When you press the ke
 
 ![image](https://user-images.githubusercontent.com/45081813/187799614-8182ee85-fec1-4b11-a975-ab427aadbca2.png)
 
-If there's still a wireframe from your selected target on the screen after removing the HUD, press the Clear Target (`Ctrl + T`) key to remove that wireframe too.
+If there's still a wireframe from your selected target on the screen after removing the HUD, press the Clear Target (`Ctrl + T`) key to remove that wireframe too. This problem used to be present in older versions of Freelancer: HD Edition, but as of v0.7, this should no longer happen.
+
+If you need to be able to toggle the HUD while docked on a base, repeat the above steps, but do it for the `OPEN LOG` key instead of the `MINIMIZE HUD` key.
 
 Have fun taking screenshots!
 
