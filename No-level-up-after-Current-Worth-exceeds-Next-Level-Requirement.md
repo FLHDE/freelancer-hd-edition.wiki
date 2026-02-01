@@ -1,7 +1,7 @@
 Players who started a vanilla playthrough on Freelancer 1.0 and continue with the HD Edition are likely to run into an issue where they can't advance to the next level. This is caused by an internal mission number change in the official Freelancer 1.1 patch, which is included in HDE.
 
 ## Tool
-A tool called [FL Save Convert](https://github.com/dmutlu/fl_convert) has been created that can automatically fix any save file that suffers from this issue. Simply select your latest save file using this tool and let it fix your save. Download the latest version of FL Save Convert here: https://github.com/dmutlu/fl_convert/releases.
+A tool called [FL Save Convert](https://github.com/dmutlu/fl_convert) has been created that can automatically fix any save file that suffers from this issue. Simply select your latest save file using this tool and let it fix your save. In Freelancer: HD Edition version 0.7 or higher, this tool can be found as `FL Save Convert.exe` in the mod's EXE directory. If it is not present, you can download the latest version of FL Save Convert here: https://github.com/dmutlu/fl_convert/releases.
 
 After the save file has been fixed, load your save file in-game. You might need to buy and/or sell one commodity in order for the game to catch up on the save file update. After that you should instantly level up and you'll be able to progress further during the story mode, as usual.
 
