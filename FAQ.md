@@ -70,6 +70,8 @@ Message us on our Discord server:
 
 [![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
 
+If you don't use Discord, [raising an issue on the GitHub repository](https://github.com/FLHDE/freelancer-hd-edition/issues) is the second-best way.
+
 Please do not ask for help via the comment section of Mod DB or Nexus Mods. You most likely won't get an answer due to neither site having a (reliable) notification system.
 <br><br>
 
