@@ -31,4 +31,4 @@ Older versions of the installer used to depend on the Microsoft Visual C++ Redis
 
 If the issue still persists after applying all the above solutions, please contact us on our Discord server and we'll help you out.
 
-[![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/ScqgYuFqmU)
+[![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/HkAeTaFVQk)
