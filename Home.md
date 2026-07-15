@@ -22,7 +22,7 @@
 * [Owning multiple ships in Single Player](https://github.com/BC46/freelancer-hd-edition/wiki/Owning-multiple-ships-in-Single-Player)
 * [How to hide the in-game HUD](https://github.com/BC46/freelancer-hd-edition/wiki/How-to-hide-the-in-game-HUD)
 * [Adjusting Gamma in (Borderless) Windowed mode](https://github.com/BC46/freelancer-hd-edition/wiki/Adjusting-Gamma-in-(Borderless)-Windowed-mode)
-* [Freelancer: HD Edition setup on Linux](https://darklab8.github.io/blog/article/article_freelancer_hd_edition_at_linux.html)
+* [Freelancer: HD Edition setup on Linux](https://web.archive.org/web/20260117212604/https://darklab8.github.io/blog/article/article_freelancer_hd_edition_at_linux.html)
 * [Installing Freelancer: HD Edition on Steam Deck](https://www.reddit.com/r/freelancer/comments/18e53dq/comment/kclhu86/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
 
 ## Informative
