@@ -7,6 +7,8 @@ If you're on Windows 10 or 11, you need to have DirectPlay enabled in order to p
 
 Go to Control Panel -> Programs -> Turn Windows features on or off, and ensure `DirectPlay` under `Legacy Components` is checked.
 
+Sometimes DirectPlay is not properly activated despite the checkbox for it being checked. To fix this, uncheck `DirectPlay`, restart your PC, then check `DirectPlay` again. If the game still does not run, continue to the next possible solution.
+
 ## Possible solution #2
 Try reinstalling the mod, but on the `Graphics API` page, make sure `dgVoodoo` is not checked. It can cause issues on some PCs.
 
