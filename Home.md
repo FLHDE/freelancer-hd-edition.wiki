@@ -1,5 +1,14 @@
 # Welcome to the Freelancer: HD Edition wiki!
 
+## Tutorials
+* [Freelancer: HD Edition installation instructions](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer:-HD-Edition-installation-instructions)
+* [How to enable native MSAA and Anisotropic Filtering](https://github.com/BC46/freelancer-hd-edition/wiki/How-to-enable-native-MSAA-and-Anisotropic-Filtering)
+* [Owning multiple ships in Single Player](https://github.com/BC46/freelancer-hd-edition/wiki/Owning-multiple-ships-in-Single-Player)
+* [How to hide the in-game HUD](https://github.com/BC46/freelancer-hd-edition/wiki/How-to-hide-the-in-game-HUD)
+* [Adjusting Gamma in (Borderless) Windowed mode](https://github.com/BC46/freelancer-hd-edition/wiki/Adjusting-Gamma-in-(Borderless)-Windowed-mode)
+* [Freelancer: HD Edition setup on Linux](https://web.archive.org/web/20260117212604/https://darklab8.github.io/blog/article/article_freelancer_hd_edition_at_linux.html)
+* [Installing Freelancer: HD Edition on Steam Deck](https://www.reddit.com/r/freelancer/comments/18e53dq/comment/kclhu86/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
+
 ## Troubleshooting
 * [Freelancer does not launch or shows a black screen and then exits](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer-does-not-launch-or-shows-a-black-screen-and-then-exits)
 * [Runtime error during mod installation](https://github.com/BC46/freelancer-hd-edition/wiki/Runtime-error-during-mod-installation)
@@ -15,15 +24,6 @@
 * [Spawned in Omicron Major when starting a new game](https://github.com/BC46/freelancer-hd-edition/wiki/Spawned-in-Omicron-Major-when-starting-a-new-game)
 * [Random 60 FPS locks and/or stutters during gameplay](https://github.com/BC46/freelancer-hd-edition/wiki/Random-60-FPS-locks-and-or-stutters-during-gameplay)
 * [dgVoodoo locks FPS or refresh rate to 60](https://github.com/BC46/freelancer-hd-edition/wiki/dgVoodoo-locks-FPS-or-refresh-rate-to-60)
-
-## Tutorials
-* [Freelancer: HD Edition installation instructions](https://github.com/BC46/freelancer-hd-edition/wiki/Freelancer:-HD-Edition-installation-instructions)
-* [How to enable native MSAA and Anisotropic Filtering](https://github.com/BC46/freelancer-hd-edition/wiki/How-to-enable-native-MSAA-and-Anisotropic-Filtering)
-* [Owning multiple ships in Single Player](https://github.com/BC46/freelancer-hd-edition/wiki/Owning-multiple-ships-in-Single-Player)
-* [How to hide the in-game HUD](https://github.com/BC46/freelancer-hd-edition/wiki/How-to-hide-the-in-game-HUD)
-* [Adjusting Gamma in (Borderless) Windowed mode](https://github.com/BC46/freelancer-hd-edition/wiki/Adjusting-Gamma-in-(Borderless)-Windowed-mode)
-* [Freelancer: HD Edition setup on Linux](https://web.archive.org/web/20260117212604/https://darklab8.github.io/blog/article/article_freelancer_hd_edition_at_linux.html)
-* [Installing Freelancer: HD Edition on Steam Deck](https://www.reddit.com/r/freelancer/comments/18e53dq/comment/kclhu86/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
 
 ## Informative
 * [Known issues](https://github.com/BC46/freelancer-hd-edition/wiki/Known-issues)
