@@ -24,6 +24,7 @@
 * [Spawned in Omicron Major when starting a new game](https://github.com/BC46/freelancer-hd-edition/wiki/Spawned-in-Omicron-Major-when-starting-a-new-game)
 * [Random 60 FPS locks and/or stutters during gameplay](https://github.com/BC46/freelancer-hd-edition/wiki/Random-60-FPS-locks-and-or-stutters-during-gameplay)
 * [dgVoodoo locks FPS or refresh rate to 60](https://github.com/BC46/freelancer-hd-edition/wiki/dgVoodoo-locks-FPS-or-refresh-rate-to-60)
+* [Sound issues](https://github.com/FLHDE/freelancer-hd-edition/wiki/Sound-issues)
 
 ## Informative
 * [Known issues](https://github.com/BC46/freelancer-hd-edition/wiki/Known-issues)
