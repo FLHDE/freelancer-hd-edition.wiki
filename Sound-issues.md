@@ -9,4 +9,4 @@ EnableDsoundWrapper        = 0
 Set this value to `1`, then save the file and exit.
 
 
-If this still does not help, try updating your audio driver.
+If this still does not help, you may revert the change you just made to `dxwrapper.ini`. Try updating your audio driver or using a different sound device (e.g. speaker or headphones).
