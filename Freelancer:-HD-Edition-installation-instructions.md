@@ -1,7 +1,7 @@
 This tutorial page will show you how to install Freelancer: HD Edition. The regular installation is done via a dedicated installer (recommended). We also do offer the option of performing a simple installation (not recommended).
 
 ## Installation via the dedicated installer
-1. Download the latest installer version of the mod from [Mod DB](https://www.moddb.com/mods/freelancer-hd-edition/downloads) or [Releases](https://github.com/FLHDE/freelancer-hd-edition/releases)
+1. Download the latest installer version of the mod from [Mod DB](https://www.moddb.com/mods/freelancer-hd-edition/downloads) or [GitHub](https://github.com/FLHDE/freelancer-hd-edition/releases/latest)
 2. Open the setup file and read the instructions on-screen carefully
 
 
