@@ -25,6 +25,7 @@
 * [Random 60 FPS locks and/or stutters during gameplay](https://github.com/BC46/freelancer-hd-edition/wiki/Random-60-FPS-locks-and-or-stutters-during-gameplay)
 * [dgVoodoo locks FPS or refresh rate to 60](https://github.com/BC46/freelancer-hd-edition/wiki/dgVoodoo-locks-FPS-or-refresh-rate-to-60)
 * [Sound issues](https://github.com/FLHDE/freelancer-hd-edition/wiki/Sound-issues)
+* ["***.dll is either not designated to run on Windows or it contains an error." message on launch](https://github.com/FLHDE/freelancer-hd-edition/wiki/%22***.dll-is-either-not-designated-to-run-on-Windows-or-it-contains-an-error.%22-message-on-launch)
 
 ## Informative
 * [Known issues](https://github.com/BC46/freelancer-hd-edition/wiki/Known-issues)
