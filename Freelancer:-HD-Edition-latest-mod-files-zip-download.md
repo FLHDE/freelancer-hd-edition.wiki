@@ -1,0 +1,1 @@
+Download the latest version of the mod zip from archive.org here: https://archive.org/details/freelancer-hd-edition-0.7.1.
