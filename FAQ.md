@@ -9,10 +9,9 @@ This page answers a bunch of frequently asked questions.
 5. [Can I play on vanilla servers with Freelancer: HD Edition?](#can-i-play-on-vanilla-servers-with-freelancer-hd-edition)
 6. [I've found a bug or other issue. What's the best way to report it?](#ive-found-a-bug-or-other-issue-whats-the-best-way-to-report-it)
 7. [Will new content e.g. new systems, ships, bases, factions, equipment ever be added to Freelancer: HD Edition?](#will-new-content-eg-new-systems-ships-bases-factions-equipment-ever-be-added-to-freelancer-hd-edition)
-8. [Can I use some of Freelancer: HD Edition's textures in my own Freelancer mod?](#can-i-use-some-of-freelancer-hd-editions-textures-in-my-own-freelancer-mod)
+8. [Can I use Freelancer: HD Edition assets in my own Freelancer mod?](#can-i-use-freelancer-hd-edition-assets-in-my-own-freelancer-mod)
 9. [What's the quickest and easiest way to contact the developers of this mod?](#whats-the-quickest-and-easiest-way-to-contact-the-developers-of-this-mod)
 10. [Can I see the Freelancer: HD Edition installer source code?](#can-i-see-the-freelancer-hd-edition-installer-source-code)
-11. [Could you add an open source license to Freelancer: HD Edition?](#could-you-add-an-open-source-license-to-freelancer-hd-edition)
 12. [After installing Freelancer: HD Edition, my antivirus keeps saying one of the files is classified as a virus. What do I do?](#after-installing-freelancer-hd-edition-my-antivirus-keeps-saying-one-of-the-files-is-classified-as-a-virus-what-do-i-do)
 13. [Does Freelancer: HD Edition work on Linux?](#does-freelancer-hd-edition-work-on-linux)
 <br><br>
@@ -57,12 +56,8 @@ Not at this time since the main goal of this project is to enhance the gameplay 
 If you're looking for a list of mods that are compatible with the HD Edition and also add new content, see https://github.com/FLHDE/freelancer-hd-edition?tab=readme-ov-file#recommendations. Moreover, be sure to check out some of the the other awesome Freelancer mods on Mod DB: https://www.moddb.com/games/freelancer/mods.
 <br><br>
 
-## Can I use some of Freelancer: HD Edition's textures in my own Freelancer mod?
-All elements listed under the `Content that is free to use in other mods or anything else, no questions asked` tab in the [Related projects section](https://github.com/FLHDE/freelancer-hd-edition#related-projects) are absolutely free to use in other mods. If you have something more specific, or anything else that is not in this list in mind, please contact us on Discord:
-
-[![Support Server](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/HkAeTaFVQk)
-
-Please keep in mind that some elements in this mod are simply copyrighted by some authors, meaning we can't grant everyone permissions to use those in other mods.
+## Can I use Freelancer: HD Edition assets in my own Freelancer mod?
+Any mod creator may freely use assets from Freelancer: HD Edition under some basic conditions. See the license file for further information: https://github.com/FLHDE/freelancer-hd-edition/blob/main/LICENSE.txt.
 <br><br>
 
 ## What's the quickest and easiest way to contact the developers of this mod?
@@ -77,10 +72,6 @@ Please do not ask for help via the comment section of Mod DB or Nexus Mods. You 
 
 ## Can I see the Freelancer: HD Edition installer source code?
 Yes of course, here's the installer's GitHub page: https://github.com/FLHDE/freelancer-hd-edition-installer.
-<br><br>
-
-## Could you add an open source license to Freelancer: HD Edition?
-We wish this would've been easier said than done. Unfortunately due to the fact that this mod contains copyrighted material, we can't give it all away under a permissive open source license. In the event that we ever find a way around this, the license we'll add to this mod repository will most likely be restrictive. However, it'll at least allow mod creators to use all of Freelancer: HD Edition in their mod.
 <br><br>
 
 ## After installing Freelancer: HD Edition, my antivirus keeps saying one of the files is classified as a virus. What do I do?
