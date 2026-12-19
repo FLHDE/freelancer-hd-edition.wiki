@@ -67,7 +67,7 @@ Message us on our Discord server:
 
 If you don't use Discord, [raising an issue on the GitHub repository](https://github.com/FLHDE/freelancer-hd-edition/issues) is the second-best way.
 
-Please do not ask for help via the comment section of Mod DB or Nexus Mods. You most likely won't get an answer due to neither site having a (reliable) notification system.
+Please do not ask for help via the comment section of Mod DB or Nexus Mods. You will most likely get a delayed answer or no answer at all due to neither site having a (reliable) notification system.
 <br><br>
 
 ## Can I see the Freelancer: HD Edition installer source code?
