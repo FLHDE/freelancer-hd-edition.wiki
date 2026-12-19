@@ -17,7 +17,7 @@ This page answers a bunch of frequently asked questions.
 <br><br>
 
 ## Is Freelancer: HD Edition compatible with other mods?
-There exist some mods that have been explicitly made compatible with the HD Edition. You can find them listed here: https://github.com/FLHDE/freelancer-hd-edition#recommendations. Otherwise in general compatibility is not guaranteed; we've made the decision to enhance other gameplay aspects of Freelancer besides textures. As a result, all changes combined aren't compatible with most total conversion mods.
+There exist some mods that have been explicitly made compatible with the HD Edition. You can find them listed here: https://github.com/FLHDE/freelancer-hd-edition#compatible-mods-and-servers. Otherwise in general compatibility is not guaranteed; we've made the decision to enhance other gameplay aspects of Freelancer besides textures. As a result, all changes combined aren't compatible with most total conversion mods.
 
 However, we've had some ideas to create a dynamic configurator tool which will allow you to select which components of Freelancer: HD Edition you'd like to install. This way making the mod compatible with other mods will be much easier.
 <br><br>
